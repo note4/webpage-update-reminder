@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://techorange.com/2026/11/30/ai-encryption-rumors-cryptographers-review-group/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 破解 RSA 加密是真是假？目前無公開證據，專家提醒銀行要保持敏捷",
+    "date": "2026-11-30 15:01:16"
+  },
+  {
+    "link": "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "工業 Edge AI PoC 成功，為何仍難規模部署？Qualcomm Dragonwing 從平台到生態系破解落地挑戰",
+    "date": "2026-11-30 14:51:45"
+  },
+  {
+    "link": "https://techorange.com/2026/11/30/ai-agents-control-deepminds-compute-gemini-experiments-recursive-self-improvement/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "從被唱衰「Gemini 完蛋了」到重回前沿，Google DeepMind 新掌門人歸功 AI 自我改進進展",
+    "date": "2026-11-30 12:54:02"
+  },
+  {
+    "link": "https://techorange.com/2026/11/30/samsung-humanoid-robot-ces-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "三星首款人形機器人傳 2027 CES 登場！聚焦手部精密操控、挑戰 99.99% 工業門檻",
+    "date": "2026-11-30 12:37:42"
+  },
+  {
+    "link": "https://techorange.com/2026/11/30/anthropic-claude-sabotage-claims-overcaution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Claude 是蓄意破壞還是過度謹慎？開發者控「說一套做一套」，Anthropic 回應模型行為爭議",
+    "date": "2026-11-30 12:07:28"
+  },
+  {
     "link": "https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "包裹顯示送達卻不見？糟糕配送讓 6 成消費者不回購，UPS、FedEx 如何用 AI 提前預防",
     "date": "2026-11-30 08:10:00"
@@ -48,30 +73,5 @@
     "link": "https://techorange.com/2026/11/27/nvidia-halts-southeast-asia-servers-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "NVIDIA 暫停東南亞四國伺服器出貨，美國新規把「算力給誰用」納入許可審查",
     "date": "2026-11-27 11:57:29"
-  },
-  {
-    "link": "https://techorange.com/2026/11/27/7-eleven-ai-data-automation-convenience/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "美國 7-Eleven 把 AI 用進招募、結帳到設備維修，招人時間從 10 天縮到不到 3 天",
-    "date": "2026-11-27 10:46:37"
-  },
-  {
-    "link": "https://techorange.com/2026/11/27/quake-ai-api-neocloud-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【雲端的下一個客戶可能是 AI 代理】Quake AI 主張以 API 取代介面，稱代理運算量可降至千分之一",
-    "date": "2026-11-27 09:12:38"
-  },
-  {
-    "link": "https://techorange.com/2026/11/27/us-ai-chip-curbs-asia-data-center-financing/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】美國 AI 晶片管制衝擊亞洲融資！66 億美元資料中心貸款案傳延宕",
-    "date": "2026-11-27 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/11/26/u-quantum-act-sovereign-fund/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "歐盟《量子法案》亮相，將搭配最高 500 億歐元主權科技基金押注 AI 與量子",
-    "date": "2026-11-26 18:33:05"
-  },
-  {
-    "link": "https://techorange.com/2026/11/26/ai-b2a-economy-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 代理怎麼挑商品？a16z 實測逾 1.1 萬次：特定需求能翻轉首選，遇到登入牆就卡關",
-    "date": "2026-11-26 17:38:31"
   }
 ]
