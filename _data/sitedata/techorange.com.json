@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "不敢讓 AI 代理經手退款、改票？AWS 推 Greenlight，用數學規則攔下違規操作",
+    "date": "2026-12-02 14:39:43"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "中國模型恐遭美管制，Amazon 推 1.1 兆參數開放權重模型 Ergo，主攻程式與 AI 代理",
+    "date": "2026-12-02 13:40:56"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 代理選型新參考：20 款模型作弊評測，OpenAI 最低 0.8%、Gemini 3.8 Flash 逾六成",
+    "date": "2026-12-02 13:22:16"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/nvidia-debuts-supercomputer-space-data-centers-lawmakers-scrutiny-ceo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "NVIDIA、SpaceX 要把 72 顆 Rubin GPU 送上太空：系統體積僅地面版三分之一，2027 年拚入軌",
+    "date": "2026-12-02 12:05:49"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/protons-lumo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【AI 助理進駐桌面，隱私成新戰場】Proton 推出 Lumo 桌面版，讓使用者逐項決定 AI 能做什麼",
+    "date": "2026-12-02 09:50:41"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/itri-amra-amr-standards-legged-robots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AMR 採購怎麼把關？專訪 AMRA 聯盟：性能、安全、通訊 3 項標準，足型機器人也納入",
+    "date": "2026-12-02 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/nvidia-ai-chip-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】NVIDIA 強化 AI 晶片所在地驗證！出口合規管理延伸至設備交付後",
+    "date": "2026-12-02 05:30:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/01/government-korean-agency-technology-standards-establish-ai-robot-learning-data/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "三星、LG 參與研發，南韓擬為機器人學習數據訂國家標準，解決跨企業難共享問題",
     "date": "2026-12-01 17:38:11"
@@ -38,40 +73,5 @@
     "link": "https://techorange.com/2026/12/01/open-weight-ai-model-on-cost/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【專用任務不必用大模型】嵌入、分類與個資偵測，是開放權重模型較划算的戰場",
     "date": "2026-12-01 10:02:29"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/ericsson-ai-networks-smart-glasses-robots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 智慧眼鏡、機器人需要什麼樣的網路？愛立信高階技術專家：上行傳輸、確定性低延遲是關鍵",
-    "date": "2026-12-01 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/amazon-trainium-ai-chips-nvidia-tsmc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】亞馬遜傳在外部資料中心測試 AI 晶片！挑戰 NVIDIA，台積電供貨成關鍵",
-    "date": "2026-12-01 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/11/30/uk-healthtech-ai-scheduling-admin/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "英國醫療體系試點 AI 排班與評估工具，融入行政文書流程、把工時與專注留給臨床",
-    "date": "2026-11-30 18:02:26"
-  },
-  {
-    "link": "https://techorange.com/2026/11/30/newsletter-bonanza-slowing-down-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "電子報也難逃 AI 衝擊？從 Substack 到 beehiiv，內容平台面臨哪些新挑戰",
-    "date": "2026-11-30 16:43:02"
-  },
-  {
-    "link": "https://techorange.com/2026/11/30/ai-encryption-rumors-cryptographers-review-group/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 破解 RSA 加密是真是假？目前無公開證據，專家提醒銀行要保持敏捷",
-    "date": "2026-11-30 15:01:16"
-  },
-  {
-    "link": "https://techorange.com/2026/11/30/qualcomm-dragonwing-snapdragon-edge-ai-poc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "工業 Edge AI PoC 成功，為何仍難規模部署？Qualcomm Dragonwing 從平台到生態系破解落地挑戰",
-    "date": "2026-11-30 14:51:45"
-  },
-  {
-    "link": "https://techorange.com/2026/11/30/ai-agents-control-deepminds-compute-gemini-experiments-recursive-self-improvement/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "從被唱衰「Gemini 完蛋了」到重回前沿，Google DeepMind 新掌門人歸功 AI 自我改進進展",
-    "date": "2026-11-30 12:54:02"
   }
 ]
