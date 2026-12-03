@@ -1,5 +1,55 @@
 [
   {
+    "link": "https://techorange.com/2026/12/03/ai-makes-individuals-faster-teams-slower/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 讓個人工作更快，為何反而可能拖慢團隊？調查：表現最好的團隊用 AI 更頻繁，也更常刪減低價值的 AI 工作",
+    "date": "2026-12-03 15:47:17"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "語音代理要快還是準？Google 讓 Gemini 4 Live 可調整「思考等級」",
+    "date": "2026-12-03 14:04:06"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-1-2-billion-seed-round/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Jeff Dean 新創 Discovery Loop 募得 12 億美元種子輪，已執行逾 5,000 次 AI 自動化改進循環",
+    "date": "2026-12-03 12:37:43"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/nsa-immediate-post-quantum-transition/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
+    "date": "2026-12-03 11:53:13"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/perplexity-autonomous-ai-hacker-defense/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
+    "date": "2026-12-03 11:50:49"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/robotics-through-parametric-design/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【一種塑膠印出肌肉、肌腱與韌帶】東京大學打造真人尺寸仿生機器腿，靠網格設計調整軟硬",
+    "date": "2026-12-03 09:54:34"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/open-source-robotics-data-surge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Hugging Face 上機器人資料集一年成長 15 倍，企業需要自己收集訓練資料嗎？",
+    "date": "2026-12-03 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/nvidia-us-ai-manufacturing-modular-ai-factory/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付",
+    "date": "2026-12-03 05:30:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "2040 恐缺工 1,100 萬人，日本拚部署千萬台 AI 機器人，BCG 估 2027 起陸續規格定型，供應鏈如何卡位？",
+    "date": "2026-12-02 17:53:50"
+  },
+  {
+    "link": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "逾半受訪美企評估用 AI 輔助核薪與調薪，IBM、Reddit 已上路，能讓薪酬更公平嗎？",
+    "date": "2026-12-02 17:45:18"
+  },
+  {
     "link": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "不敢讓 AI 代理經手退款、改票？AWS 推 Greenlight，用數學規則攔下違規操作",
     "date": "2026-12-02 14:39:43"
@@ -23,55 +73,5 @@
     "link": "https://techorange.com/2026/12/02/protons-lumo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【AI 助理進駐桌面，隱私成新戰場】Proton 推出 Lumo 桌面版，讓使用者逐項決定 AI 能做什麼",
     "date": "2026-12-02 09:50:41"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/itri-amra-amr-standards-legged-robots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AMR 採購怎麼把關？專訪 AMRA 聯盟：性能、安全、通訊 3 項標準，足型機器人也納入",
-    "date": "2026-12-02 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/nvidia-ai-chip-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】NVIDIA 強化 AI 晶片所在地驗證！出口合規管理延伸至設備交付後",
-    "date": "2026-12-02 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/government-korean-agency-technology-standards-establish-ai-robot-learning-data/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "三星、LG 參與研發，南韓擬為機器人學習數據訂國家標準，解決跨企業難共享問題",
-    "date": "2026-12-01 17:38:11"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/aws-quick-ai-office-suite/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的游標，可與員工共編檔案",
-    "date": "2026-12-01 17:12:51"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/apple-siri-ai-news-publisher-deals/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "蘋果與 BBC、CNN 等出版商簽約供 Siri AI 引用，據報依內容使用多寡付費",
-    "date": "2026-12-01 16:29:11"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/amazon-chips-ai-nvidia/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Amazon 借 AI 代理重做 Trainium 開發工具，拚 2027 年底對外賣晶片、挑戰 NVIDIA",
-    "date": "2026-12-01 13:45:01"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/china-legged-robot-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "中國腿式機器人出口新規：符合 7 項指標之一即列管，關節、軟體與技術也要許可",
-    "date": "2026-12-01 12:52:46"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/anthropic-openai-ai-safety-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 巨頭齊喊煞車！Anthropic 試行 14 天自我改進速限，Open AI 同步呼籲為超級智慧設上限",
-    "date": "2026-12-01 12:20:21"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/llmjacking-ai-cloud-bill-google/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "駭客以 LLMjacking 手法盜用 API 金鑰、轉售 AI 存取權，受害企業累計費用最高達百萬美元",
-    "date": "2026-12-01 10:02:52"
-  },
-  {
-    "link": "https://techorange.com/2026/12/01/open-weight-ai-model-on-cost/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【專用任務不必用大模型】嵌入、分類與個資偵測，是開放權重模型較划算的戰場",
-    "date": "2026-12-01 10:02:29"
   }
 ]
