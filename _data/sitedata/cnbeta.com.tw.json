@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589388.htm",
+    "title": "台积电亚利桑那再投千亿美元 特朗普与库克、苏姿丰同台见证",
+    "date": "2026-12-05 05:02:48"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589386.htm",
+    "title": "亚马逊下一代AI芯片将采用三星与SK海力士HBM内存",
+    "date": "2026-12-05 05:02:05"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/science/1589384.htm",
+    "title": "Terrawave的激光钻头成功熔穿坚硬岩石 地热发电有望随处可用",
+    "date": "2026-12-05 04:32:12"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589382.htm",
+    "title": "比特币跌破5万美元 因人工智能引发对加密技术担忧",
+    "date": "2026-12-05 04:29:44"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589380.htm",
+    "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+    "date": "2026-12-05 04:28:24"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589378.htm",
+    "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+    "date": "2026-12-05 04:28:15"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589376.htm",
+    "title": "近四分之三企业已部署智能体AI 四成预计将因之裁员",
+    "date": "2026-12-05 00:33:17"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589374.htm",
+    "title": "OpenAI推出ChatGPT“税务体检”功能 免费助美国用户提前规划报税季",
+    "date": "2026-12-05 00:32:28"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589372.htm",
+    "title": "上海政坛震荡波及科技融资 两家AI企业暂停赴港上市",
+    "date": "2026-12-05 00:01:56"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/tech/1589370.htm",
     "title": "英特尔发布 Arc Pro B65 Super 工作站显卡",
     "date": "2026-12-04 23:51:21"
@@ -28,50 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/tech/1589360.htm",
     "title": "农夫山泉发公告：钟睒睒捐100亿元股份建钱塘大学",
     "date": "2026-12-04 22:19:42"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589358.htm",
-    "title": "SK海力士放弃在纽约州北部建设450亿美元NAND工厂的计划",
-    "date": "2026-12-04 21:53:43"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1589356.htm",
-    "title": "退役盖亚望远镜发布迄今最详尽银河系地图",
-    "date": "2026-12-04 21:52:40"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589354.htm",
-    "title": "日本开发者打造蜜罐 用6亿条AI生成数据扰乱黑客市场",
-    "date": "2026-12-04 21:50:25"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589352.htm",
-    "title": "Arm首席执行官雷内·哈斯获数亿美元薪酬包 英伟达曾邀其接替黄仁勋",
-    "date": "2026-12-04 21:49:35"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589350.htm",
-    "title": "黄仁勋在国会山遭两党严厉质问 中国舆论寄予同情",
-    "date": "2026-12-04 21:46:59"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589348.htm",
-    "title": "美国芯片出口新规再收紧 亚洲AI数据中心融资遭银行更严格审查",
-    "date": "2026-12-04 21:45:29"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1589346.htm",
-    "title": "加拿大发现新寄生蜂物种 或可助农民减少农药依赖",
-    "date": "2026-12-04 21:42:44"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589344.htm",
-    "title": "爆料称iPhone 18量产推迟 原因指向苹果CEO特努斯的“主动决策”",
-    "date": "2026-12-04 21:40:11"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1589342.htm",
-    "title": "1.1万多颗“星链”卫星 其中1000颗将离轨烧毁",
-    "date": "2026-12-04 18:27:51"
   }
 ]
