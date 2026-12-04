@@ -1,5 +1,20 @@
 [
   {
+    "link": "https://techorange.com/2026/12/04/minimax-m4-new-frontier-model-optimized-nvidia-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "算力只有 GB300 的 13%，MiniMax 如何讓 M4 在華為晶片上的處理量達到 Kimi K3.1 的 3 倍？",
+    "date": "2026-12-04 18:01:58"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/meta-muse-hardware-smartwatch-phone-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Meta 技術長：2027「一切都和 Muse 有關」，手錶可望重啟、考慮做類 iPhone 裝置",
+    "date": "2026-12-04 16:51:17"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/satoshi-era-bitcoin-oldest-dormant-coins-move/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "沉睡近 17 年的 800 枚早期比特幣首度轉出，換個地址就能抵禦量子攻擊嗎？",
+    "date": "2026-12-04 15:52:20"
+  },
+  {
     "link": "https://techorange.com/2026/12/04/mistral-crashtral-crash-simulation/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "整車碰撞預測從數小時縮到幾秒？Mistral 推實體 AI 模型 Crashtral，Stellantis 已用自家資料評估",
     "date": "2026-12-04 14:12:17"
@@ -58,20 +73,5 @@
     "link": "https://techorange.com/2026/12/03/nsa-immediate-post-quantum-transition/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
     "date": "2026-12-03 11:53:13"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/perplexity-autonomous-ai-hacker-defense/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
-    "date": "2026-12-03 11:50:49"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/robotics-through-parametric-design/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【一種塑膠印出肌肉、肌腱與韌帶】東京大學打造真人尺寸仿生機器腿，靠網格設計調整軟硬",
-    "date": "2026-12-03 09:54:34"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/open-source-robotics-data-surge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Hugging Face 上機器人資料集一年成長 15 倍，企業需要自己收集訓練資料嗎？",
-    "date": "2026-12-03 08:10:00"
   }
 ]
