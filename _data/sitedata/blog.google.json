@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+    "title": "[英] Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+    "date": "2026-12-04 02:30:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+    "title": "[英] Try Pillowfort, an experimental game creation tool built with game creators",
+    "date": "2026-12-04 02:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "title": "[英] Introducing mid-conversation instructions in the Gemini API",
+    "date": "2026-12-04 02:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "title": "[英] The latest AI news we announced in November 2026",
+    "date": "2026-12-04 01:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "title": "[英] Introducing MedGemma 2: our most advanced open model for healthcare",
+    "date": "2026-12-04 01:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "title": "[英] 3 Gemini holiday trends — and prompts to try",
+    "date": "2026-12-03 22:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+    "title": "[英] Supporting the U.S. government's guidance on post-quantum cryptography",
+    "date": "2026-12-03 20:54:00"
+  },
+  {
+    "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+    "title": "[英] Stay ahead of culture with YouTube Insights.",
+    "date": "2026-12-03 17:26:00"
+  },
+  {
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
     "title": "[英] Introducing Gemini 4 Live and Gemini 4 Live Translate",
     "date": "2026-12-03 01:00:00"
@@ -20,58 +60,18 @@
     "date": "2026-12-03 00:00:00"
   },
   {
-    "link": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
-    "title": "[英] 4 new updates in the Android 17 December release",
+    "link": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+    "title": "[英] December Android Drop: Share moments with tap to share, video maker, and more",
     "date": "2026-12-02 03:00:00"
   },
   {
-    "link": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
-    "title": "[英] December Android Drop: Share moments with tap to share, video maker, and more",
+    "link": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+    "title": "[英] 4 new updates in the Android 17 December release",
     "date": "2026-12-02 03:00:00"
   },
   {
     "link": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
     "title": "[英] Create polished videos out of your everyday clips in Google Photos.",
     "date": "2026-12-02 03:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
-    "title": "[英] Ask Family Link makes managing parental controls easier",
-    "date": "2026-12-02 01:00:00"
-  },
-  {
-    "link": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
-    "title": "[英] Look back at your year with YouTube Recap",
-    "date": "2026-12-02 01:00:00"
-  },
-  {
-    "link": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
-    "title": "[英] YouTube’s 2026 end-of-year lists are here",
-    "date": "2026-12-02 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-    "title": "[英] CellGemma: Predicting cell responses to help accelerate cancer research",
-    "date": "2026-12-02 01:00:00"
-  },
-  {
-    "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-    "title": "[英] 4 artists debut works from our first Dataland residency",
-    "date": "2026-12-02 01:00:00"
-  },
-  {
-    "link": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
-    "title": "[英] Build your audience and measure performance with new Search updates",
-    "date": "2026-12-01 21:30:00"
-  },
-  {
-    "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
-    "title": "[英] What this year’s Black Friday trends say about how people shop",
-    "date": "2026-12-01 03:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "title": "[英] How agents are reshaping software engineering",
-    "date": "2026-12-01 01:00:00"
   }
 ]

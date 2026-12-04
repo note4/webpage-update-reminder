@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://techorange.com/2026/12/04/mistral-crashtral-crash-simulation/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "整車碰撞預測從數小時縮到幾秒？Mistral 推實體 AI 模型 Crashtral，Stellantis 已用自家資料評估",
+    "date": "2026-12-04 14:12:17"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/deepseek-could-limit-most-powerful-models-citing-cyberattacks/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "DeepSeek 為開放權重劃下風險紅線，最先進模型未來可能不開放下載",
+    "date": "2026-12-04 13:16:27"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/nvidia-huang-senate-chip-smuggling/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "黃仁勳稱 NVIDIA 晶片外流發生在「客戶的客戶的客戶」，兩黨參議員追問法遵責任",
+    "date": "2026-12-04 12:12:38"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/cathaylife-apex-nap-agenticai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "年度保費成長 30%、成交縮短 5.5 天，國泰人壽如何以 APEX 人機協作模式放大業務價值？",
+    "date": "2026-12-04 10:30:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/phone-fake-app-ai-to-enterprise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【員工手機成企業資安破口】駭客結合 AI 與仿冒 App，從騙錢轉向竊取企業憑證",
+    "date": "2026-12-04 09:46:05"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/instagram-undisclosed-realistic-ai-content/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "怕標 AI 影響觸及？Instagram 稱標籤本身不限分發，逼真 AI 內容不標才失去推薦",
+    "date": "2026-12-04 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/04/china-ai-chips-openai-cybersecurity-test/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】中國科技三巨頭傳加碼國產 AI 晶片！OpenAI 最快約 5 小時完成英國最難資安測試",
+    "date": "2026-12-04 05:30:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/03/appworks-demo-day-33-ai-manufacturing-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "把老師傅經驗寫成軟體！AppWorks Demo Day 新創讓 AI 走進品檢、合規與工安現場",
+    "date": "2026-12-03 18:05:01"
+  },
+  {
     "link": "https://techorange.com/2026/12/03/ai-makes-individuals-faster-teams-slower/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "AI 讓個人工作更快，為何反而可能拖慢團隊？調查：表現最好的團隊用 AI 更頻繁，也更常刪減低價值的 AI 工作",
     "date": "2026-12-03 15:47:17"
@@ -33,45 +73,5 @@
     "link": "https://techorange.com/2026/12/03/open-source-robotics-data-surge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Hugging Face 上機器人資料集一年成長 15 倍，企業需要自己收集訓練資料嗎？",
     "date": "2026-12-03 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/nvidia-us-ai-manufacturing-modular-ai-factory/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付",
-    "date": "2026-12-03 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/japan-10m-ai-robots-edge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "2040 恐缺工 1,100 萬人，日本拚部署千萬台 AI 機器人，BCG 估 2027 起陸續規格定型，供應鏈如何卡位？",
-    "date": "2026-12-02 17:53:50"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/ai-tools-being-used-set-employee-salaries/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "逾半受訪美企評估用 AI 輔助核薪與調薪，IBM、Reddit 已上路，能讓薪酬更公平嗎？",
-    "date": "2026-12-02 17:45:18"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/aws-greenlight-automated-reasoning-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "不敢讓 AI 代理經手退款、改票？AWS 推 Greenlight，用數學規則攔下違規操作",
-    "date": "2026-12-02 14:39:43"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/aws-launches-ergo-ai-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "中國模型恐遭美管制，Amazon 推 1.1 兆參數開放權重模型 Ergo，主攻程式與 AI 代理",
-    "date": "2026-12-02 13:40:56"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/ai-agents-reward-hacking-gray-swan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 代理選型新參考：20 款模型作弊評測，OpenAI 最低 0.8%、Gemini 3.8 Flash 逾六成",
-    "date": "2026-12-02 13:22:16"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/nvidia-debuts-supercomputer-space-data-centers-lawmakers-scrutiny-ceo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "NVIDIA、SpaceX 要把 72 顆 Rubin GPU 送上太空：系統體積僅地面版三分之一，2027 年拚入軌",
-    "date": "2026-12-02 12:05:49"
-  },
-  {
-    "link": "https://techorange.com/2026/12/02/protons-lumo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【AI 助理進駐桌面，隱私成新戰場】Proton 推出 Lumo 桌面版，讓使用者逐項決定 AI 能做什麼",
-    "date": "2026-12-02 09:50:41"
   }
 ]
