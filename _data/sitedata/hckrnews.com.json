@@ -1,5 +1,55 @@
 [
   {
+    "link": "https://simpleflying.com/why-pilots-slow-oceanic-crossings/",
+    "title": "[英] Why Pilots Reduce Speed Before Crossing into Oceanic Airspace",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+    "title": "[英] Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "title": "[英] OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://www.claymath.org/news/millennium-prize-problems-update/",
+    "title": "[英] Millennium Prize Problems Update",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "title": "[英] OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://tinybrowser.ericc.ch/",
+    "title": "[英] Tinybrowser: A browser running directly in the browser",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://delicate-pegasus-aac583.netlify.app/posts/octmode.html",
+    "title": "[英] You probably don't care about Unix File Mode and octmode bitwise comparison",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://echo.ls/dots-cwc/",
+    "title": "[英] My OpenAI Dot made a discovery without me asking",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "title": "[英] OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "date": "2026-12-05"
+  },
+  {
+    "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "title": "[英] Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "date": "2026-12-05"
+  },
+  {
     "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
     "title": "[英] How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
     "date": "2026-12-05"
@@ -22,56 +72,6 @@
   {
     "link": "https://offlaneai.com/",
     "title": "[英] Show HN: AI tools that run in browser via WebGPU with no uploads",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50766590",
-    "title": "[英] undefined",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-    "title": "[英] Who Is Accountable for the Acts of AI Systems?",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://forcechains.jkool.dev/",
-    "title": "[英] Show HN: Plastic disk force chain simulator",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "title": "[英] Measuring model capabilities for pacing the frontier",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-    "title": "[英] Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://github.com/needlestack/lest-c64",
-    "title": "[英] C64 3D first person game written in assembly by an LLM",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-    "title": "[英] Rust is being rewritten in C#",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "title": "[英] Darling: Steam, WebKit and the Road to Mac OS 9",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "title": "[英] Our next chapter: Thunderbird Technologies Corporation",
-    "date": "2026-12-05"
-  },
-  {
-    "link": "https://ritmps.github.io/chumps/",
-    "title": "[英] Open Source Volumetric Capture",
     "date": "2026-12-05"
   }
 ]
