@@ -1,5 +1,65 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589496.htm",
+    "title": "GeForce RTX 5090显卡在美国亚马逊平台出现明显降价 部分型号降14.9%",
+    "date": "2026-12-06 03:37:56"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/science/1589494.htm",
+    "title": "科学家首次实现光的“时间反射” 让红外光在材料突变中折返",
+    "date": "2026-12-06 03:35:28"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589492.htm",
+    "title": "美光证实已不再生产移动NAND存储器",
+    "date": "2026-12-06 03:34:31"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589490.htm",
+    "title": "加州将要求大型企业为消费者提供“人工客服权”",
+    "date": "2026-12-06 03:30:32"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589488.htm",
+    "title": "无人成功入侵比特币 但其市价因担忧密码学已暴跌65%",
+    "date": "2026-12-06 03:28:25"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/science/1589486.htm",
+    "title": "天问二号探测器首次成功开展小行星采样",
+    "date": "2026-12-06 03:16:13"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589484.htm",
+    "title": "英特尔下一代Core Ultra Series 4“Nova Lake”处理器徽标曝光",
+    "date": "2026-12-05 23:56:22"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589482.htm",
+    "title": "英特尔确认其超线程技术在多代处理器中存在缺陷 且没有计划修复",
+    "date": "2026-12-05 23:55:43"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1589480.htm",
+    "title": "传TGA 2026不会公布新《光环》和Helix主机消息",
+    "date": "2026-12-05 22:11:32"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589478.htm",
+    "title": "英特尔2027年双路线CPU曝光：Nova Lake-S与Raptor Lake Next同日上市",
+    "date": "2026-12-05 22:11:16"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1589476.htm",
+    "title": "开源显卡驱动NVDRIVER启动Windows版开发 拟覆盖GTX 750至RTX 50系列",
+    "date": "2026-12-05 22:10:58"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1589474.htm",
+    "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+    "date": "2026-12-05 22:09:01"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/tech/1589472.htm",
     "title": "Mozilla发布Llamafile 0.10.7 升级底层并初步引入Agentfile",
     "date": "2026-12-05 20:37:21"
@@ -13,65 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/game/1589468.htm",
     "title": "《仙剑奇侠传四 重制版》全新预告 发售日、定价公开",
     "date": "2026-12-05 20:31:40"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589466.htm",
-    "title": "Epic Games CEO蒂姆·斯威尼称赞Gemini Neon“极其聪明” 推理能力让自己难以跟上",
-    "date": "2026-12-05 20:29:56"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/game/1589464.htm",
-    "title": "NAND存储芯片短缺推高Switch 2实体卡带成本 任天堂或加速转向“游戏钥匙卡”",
-    "date": "2026-12-05 20:23:46"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589462.htm",
-    "title": "给机器人做鞋垫 成了一门大生意",
-    "date": "2026-12-05 18:08:19"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/movie/1589460.htm",
-    "title": "王自如再谈与罗永浩论战：我今天能活得很好 恰恰是因为那一架",
-    "date": "2026-12-05 18:07:00"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589458.htm",
-    "title": "微软更新文档澄清新版Copilot使用限额 包括聊天功能",
-    "date": "2026-12-05 17:56:20"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589456.htm",
-    "title": "全球首架获准全自动起飞的商用客机诞生",
-    "date": "2026-12-05 17:54:12"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589454.htm",
-    "title": "OpenAI被困在增长里",
-    "date": "2026-12-05 17:00:40"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589452.htm",
-    "title": "长鑫HBM3e内存终于量产 明年还有大惊喜",
-    "date": "2026-12-05 16:58:21"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1589450.htm",
-    "title": "830元拿下14核处理器 英特尔神U低价性能不输i7",
-    "date": "2026-12-05 16:57:09"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/game/1589448.htm",
-    "title": "Unity推出AI氛围编程工具 无需启动引擎即可开发游戏",
-    "date": "2026-12-05 16:56:50"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/movie/1589446.htm",
-    "title": "卡莉·蕾·杰普森买PS5游玩《GTA6》 亲自体验配有自己歌曲的任务",
-    "date": "2026-12-05 16:56:34"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/game/1589444.htm",
-    "title": "Game Informer向GameStop索回游戏珍藏库 称出售藏品是亵渎之举",
-    "date": "2026-12-05 15:13:24"
   }
 ]
