@@ -1,5 +1,10 @@
 [
   {
+    "link": "https://techorange.com/2026/12/07/tsmc-arizona-fab5-nvidia-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】台積電美國第五座晶圓廠動土！NVIDIA 延交季報、重查部分台灣出貨",
+    "date": "2026-12-07 05:30:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/05/ai-code-review-report/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【2026 AI 程式碼審查報告】僅 26% 工程師完全看懂自己審查的 AI 程式碼，56% 認為它們更難維護",
     "date": "2026-12-05 06:29:00"
@@ -68,10 +73,5 @@
     "link": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "語音代理要快還是準？Google 讓 Gemini 4 Live 可調整「思考等級」",
     "date": "2026-12-03 14:04:06"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-1-2-billion-seed-round/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Jeff Dean 新創 Discovery Loop 募得 12 億美元種子輪，已執行逾 5,000 次 AI 自動化改進循環",
-    "date": "2026-12-03 12:37:43"
   }
 ]
