@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://techorange.com/2026/12/07/urban-outfitters-ai-cost/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "打樣前就看見成本：美零售集團 Urban Outfitters 導入 AI，把毛利評估提前到設計階段",
+    "date": "2026-12-07 14:56:21"
+  },
+  {
+    "link": "https://techorange.com/2026/12/07/nadella-two-frontiers-cost-to-outcome/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "微軟執行長納德拉：選 AI 別只追最強模型，先問每項任務「值得多少智慧」",
+    "date": "2026-12-07 14:00:08"
+  },
+  {
+    "link": "https://techorange.com/2026/12/07/heypcb-circuit-world-open-source-pcbs/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "HeyPCB 要讓電路板像 GitHub 程式碼一樣 Fork，逾 4 萬個設計可用 AI 改版",
+    "date": "2026-12-07 12:57:05"
+  },
+  {
+    "link": "https://techorange.com/2026/12/07/ai-cryptography-weakness-anthropic-openai-pqc-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 找出部分密碼學弱點，Anthropic、OpenAI 加速自家後量子遷移，拚 2027 上半年完成",
+    "date": "2026-12-07 12:17:01"
+  },
+  {
+    "link": "https://techorange.com/2026/12/07/fountain-launches-orchestra/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【AI 代理人接手補班與招募】Fountain 推出 Orchestra，會一直打電話直到有人接下班次",
+    "date": "2026-12-07 10:44:37"
+  },
+  {
+    "link": "https://techorange.com/2026/12/07/ai-robosimstudio-gap-vabar-nvidia/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【AI 代理替機器人寫程式】UC 柏克萊與 NVIDIA 推開源工具，有望改變工業機器人開發模式",
+    "date": "2026-12-07 10:07:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/07/lawsnote-lawbank-crawler-acquittal/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Lawsnote 爬蟲案二審無罪：爬取逾越容許範圍，為何仍未被認定「致生損害」？",
+    "date": "2026-12-07 08:10:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/07/tsmc-arizona-fab5-nvidia-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【科技早餐】台積電美國第五座晶圓廠動土！NVIDIA 延交季報、重查部分台灣出貨",
     "date": "2026-12-07 05:30:00"
@@ -38,40 +73,5 @@
     "link": "https://techorange.com/2026/12/04/nvidia-huang-senate-chip-smuggling/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "黃仁勳稱 NVIDIA 晶片外流發生在「客戶的客戶的客戶」，兩黨參議員追問法遵責任",
     "date": "2026-12-04 12:12:38"
-  },
-  {
-    "link": "https://techorange.com/2026/12/04/cathaylife-apex-nap-agenticai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "年度保費成長 30%、成交縮短 5.5 天，國泰人壽如何以 APEX 人機協作模式放大業務價值？",
-    "date": "2026-12-04 10:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/04/phone-fake-app-ai-to-enterprise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【員工手機成企業資安破口】駭客結合 AI 與仿冒 App，從騙錢轉向竊取企業憑證",
-    "date": "2026-12-04 09:46:05"
-  },
-  {
-    "link": "https://techorange.com/2026/12/04/instagram-undisclosed-realistic-ai-content/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "怕標 AI 影響觸及？Instagram 稱標籤本身不限分發，逼真 AI 內容不標才失去推薦",
-    "date": "2026-12-04 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/04/china-ai-chips-openai-cybersecurity-test/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】中國科技三巨頭傳加碼國產 AI 晶片！OpenAI 最快約 5 小時完成英國最難資安測試",
-    "date": "2026-12-04 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/appworks-demo-day-33-ai-manufacturing-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "把老師傅經驗寫成軟體！AppWorks Demo Day 新創讓 AI 走進品檢、合規與工安現場",
-    "date": "2026-12-03 18:05:01"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/ai-makes-individuals-faster-teams-slower/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 讓個人工作更快，為何反而可能拖慢團隊？調查：表現最好的團隊用 AI 更頻繁，也更常刪減低價值的 AI 工作",
-    "date": "2026-12-03 15:47:17"
-  },
-  {
-    "link": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "語音代理要快還是準？Google 讓 Gemini 4 Live 可調整「思考等級」",
-    "date": "2026-12-03 14:04:06"
   }
 ]
