@@ -1,77 +1,77 @@
 [
   {
-    "link": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
-    "title": "[英] Quantifying the Mathocalypse",
-    "date": "2026-12-07"
+    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "title": "[英] 21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-    "title": "[英] The Nvidia Trainwreck",
-    "date": "2026-12-07"
+    "link": "https://github.com/gitkb/meta",
+    "title": "[英] Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/",
-    "title": "[英] Funny Bugs: DMA Myths",
-    "date": "2026-12-07"
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "title": "[英] Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://github.com/PelagionRobotics/pelagion-quantum-handshake",
-    "title": "[英] Pqtls: Verify your migration to hybrid post-quantum TLS, from src to live prd",
-    "date": "2026-12-07"
+    "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "title": "[英] OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://blog.con.rs/2026/12/02/capability-gap.html",
-    "title": "[英] The software industry was built on a capability gap that no longer exists",
-    "date": "2026-12-07"
+    "link": "https://github.com/gfire-sigs/gvx",
+    "title": "[英] Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
-    "title": "[英] A Design for a Mechanical Computer",
-    "date": "2026-12-07"
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "title": "[英] Ask HN: Is AI \"Skill\" Irrelevant?",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://dbushell.com/2026/11/16/visited-links/",
-    "title": "[英] Visited Links Are Purple",
-    "date": "2026-12-07"
+    "link": "https://cohere.com/blog/transcribe-2",
+    "title": "[英] Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-    "title": "[英] A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-    "date": "2026-12-07"
+    "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "title": "[英] Disruption with GitHub Actions",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-    "title": "[英] FreeCAD 26.3 released, moving to three releases a year",
-    "date": "2026-12-07"
+    "link": "https://news.ycombinator.com/item?id=50798828",
+    "title": "[英] Thank You HN: Six Years of Mathematics",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://chetaslua.github.io/pelican-ride/",
-    "title": "[英] Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-    "date": "2026-12-07"
+    "link": "https://www.int08h.com/post/p-256-obituary/",
+    "title": "[英] P-256, Workhorse Elliptic Curve, Dies at 29",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "title": "[英] I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-    "date": "2026-12-07"
+    "link": "https://orlp.net/blog/utf8-dfa/",
+    "title": "[英] A Better UTF-8 Automaton",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-    "title": "[英] Hardware design rules you should never break",
-    "date": "2026-12-07"
+    "link": "https://hex.pm/blog/security-incident-follow-up",
+    "title": "[英] Security Incident Follow-Up",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-    "title": "[英] Sovereign Agents: The Pathway to Irreversible Loss of Control",
-    "date": "2026-12-07"
+    "link": "https://github.com/xbox/cli/blob/main/docs/README.md",
+    "title": "[英] Xbox CLI",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin",
-    "title": "[英] Enough with the Implausible 'Alice Huang Might Not Be a Spy' Spin",
-    "date": "2026-12-07"
+    "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "title": "[英] NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "date": "2026-12-08"
   },
   {
-    "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
-    "title": "[英] The Proof in the Code",
-    "date": "2026-12-07"
+    "link": "https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries/",
+    "title": "[英] Good Product Development Teams Have Messy Boundaries",
+    "date": "2026-12-08"
   }
 ]
