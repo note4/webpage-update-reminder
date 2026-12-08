@@ -1,77 +1,77 @@
 [
   {
-    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-    "title": "[英] 21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "link": "https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/",
+    "title": "[英] What kind of facilities does the Internet Archive have and how is it operated?",
     "date": "2026-12-08"
   },
   {
-    "link": "https://github.com/gitkb/meta",
-    "title": "[英] Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+    "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+    "title": "[英] Zeit AI (YC S24) is hiring a product engineer (London)",
     "date": "2026-12-08"
   },
   {
-    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "title": "[英] Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "link": "https://est900.com/writeup",
+    "title": "[英] From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
     "date": "2026-12-08"
   },
   {
-    "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-    "title": "[英] OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "link": "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026",
+    "title": "[英] Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
     "date": "2026-12-08"
   },
   {
-    "link": "https://github.com/gfire-sigs/gvx",
-    "title": "[英] Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+    "link": "https://thebaffler.com/latest/blockheads-dolan",
+    "title": "[英] The enduring appeal of the puzzle game",
     "date": "2026-12-08"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=50796504",
-    "title": "[英] Ask HN: Is AI \"Skill\" Irrelevant?",
+    "link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+    "title": "[英] The life and times of \"Colorless green ideas sleep furiously\"",
     "date": "2026-12-08"
   },
   {
-    "link": "https://cohere.com/blog/transcribe-2",
-    "title": "[英] Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "link": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+    "title": "[英] Real Tracks Are Becoming Too Expensive for Racing Games",
     "date": "2026-12-08"
   },
   {
-    "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-    "title": "[英] Disruption with GitHub Actions",
+    "link": "https://getfrostbyte.dev/?via=hn",
+    "title": "[英] Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
     "date": "2026-12-08"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=50798828",
-    "title": "[英] Thank You HN: Six Years of Mathematics",
+    "link": "https://mrbruh.com/zoom/",
+    "title": "[英] Finding a zero-day RCE in Zoom's custom video codec",
     "date": "2026-12-08"
   },
   {
-    "link": "https://www.int08h.com/post/p-256-obituary/",
-    "title": "[英] P-256, Workhorse Elliptic Curve, Dies at 29",
+    "link": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+    "title": "[英] Qwen 4 Is Looped?",
     "date": "2026-12-08"
   },
   {
-    "link": "https://orlp.net/blog/utf8-dfa/",
-    "title": "[英] A Better UTF-8 Automaton",
+    "link": "https://blog.coredump.cx/p/lets-make-a-theremin",
+    "title": "[英] Let's Make a Theremin",
     "date": "2026-12-08"
   },
   {
-    "link": "https://hex.pm/blog/security-incident-follow-up",
-    "title": "[英] Security Incident Follow-Up",
+    "link": "https://zhoujingyu.com/nedo/",
+    "title": "[英] Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
     "date": "2026-12-08"
   },
   {
-    "link": "https://github.com/xbox/cli/blob/main/docs/README.md",
-    "title": "[英] Xbox CLI",
+    "link": "https://postbirdapp.com/",
+    "title": "[英] Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
     "date": "2026-12-08"
   },
   {
-    "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-    "title": "[英] NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "link": "https://www.datawrapper.de/blog/pie-map-remake-wwii",
+    "title": "[英] Germany in ruins: Remaking an 80-year-old map",
     "date": "2026-12-08"
   },
   {
-    "link": "https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries/",
-    "title": "[英] Good Product Development Teams Have Messy Boundaries",
+    "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "title": "[英] Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
     "date": "2026-12-08"
   }
 ]
