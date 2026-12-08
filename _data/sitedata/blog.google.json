@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+    "title": "[英] Bringing Nano Banana 3 to Google Flow",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "title": "[英] Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+    "title": "[英] Create comics with Gemini Notebook.",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
+    "link": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+    "title": "[英] Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "title": "[英] Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "title": "[英] Nano Banana 3 brings precise creative control to your images",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
+    "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+    "title": "[英] Scaling AI solutions in accessibility, food security, health, and wildfires",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "title": "[英] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "date": "2026-12-09 01:00:00"
+  },
+  {
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "title": "[英] Join Google and Kaggle’s new AI Evaluation Intensive",
     "date": "2026-12-08 02:00:00"
@@ -33,45 +73,5 @@
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "title": "[英] Introducing mid-conversation instructions in the Gemini API",
     "date": "2026-12-04 02:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "title": "[英] The latest AI news we announced in November 2026",
-    "date": "2026-12-04 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-    "title": "[英] Introducing MedGemma 2: our most advanced open model for healthcare",
-    "date": "2026-12-04 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "title": "[英] 3 Gemini holiday trends — and prompts to try",
-    "date": "2026-12-03 22:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
-    "title": "[英] Supporting the U.S. government's guidance on post-quantum cryptography",
-    "date": "2026-12-03 20:54:00"
-  },
-  {
-    "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
-    "title": "[英] Stay ahead of culture with YouTube Insights.",
-    "date": "2026-12-03 17:26:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-    "title": "[英] Introducing Gemini 4 Live and Gemini 4 Live Translate",
-    "date": "2026-12-03 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-    "title": "[英] See what 14 builders are making with Gemini 4 models",
-    "date": "2026-12-03 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-    "title": "[英] We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-    "date": "2026-12-03 00:00:00"
   }
 ]
