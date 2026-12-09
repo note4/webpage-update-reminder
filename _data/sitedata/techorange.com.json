@@ -1,7 +1,22 @@
 [
   {
+    "link": "https://techorange.com/2026/12/09/taiwan-robotics-conference-total-solution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "「今年是機器人爆發的一年。」數發部次長楊佳玲：台灣要從零組件供應轉型整體解決方案提供者",
+    "date": "2026-12-09 13:49:50"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/overland-ai-raises-autonomous-ground-vehicles/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "不靠 GPS、不靠遙控：國防新創 Overland AI 募 3.6 億美元建廠，拚量產全自主地面載具",
+    "date": "2026-12-09 13:39:17"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/big-banks-interoperable-digital-money/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "美國大型銀行數位貨幣先求整合：千億美元級銀行 71% 優先設計互通系統，為何要先接得上同業？",
+    "date": "2026-12-09 13:23:21"
+  },
+  {
     "link": "https://techorange.com/2026/12/09/anthropic-bans-claude-cryptanalysis-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Anthropic 禁止用 Claude 研發密碼破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
+    "title": "Anthropic 禁止用 Claude 研發密碼學破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
     "date": "2026-12-09 11:50:55"
   },
   {
@@ -58,20 +73,5 @@
     "link": "https://techorange.com/2026/12/08/interoperable-context-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "換 AI 代理不必重建脈絡？OpenAI、微軟、NVIDIA 加入 Notion 互通倡議",
     "date": "2026-12-08 12:17:42"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/canton-network-privacy-blockchain/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "只讓交易方看見必要資訊，Canton Network 打造「隱私區塊鏈」瞄準傳統金融機構",
-    "date": "2026-12-08 09:43:23"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/6-technology-trends/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI、量子、生技、自主系統、機器人、能源與太空，六大科技串連讓數位決策加速走進實體世界",
-    "date": "2026-12-08 09:43:03"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/vicone-rhc-cve-cybersecurity/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "解析機器人漏洞如何串成攻擊路徑，VicOne 擴充 Physical AI 漏洞資料庫逾 1,100 筆紀錄的關鍵資訊",
-    "date": "2026-12-08 09:00:00"
   }
 ]
