@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://techorange.com/2026/12/09/anthropic-bans-claude-cryptanalysis-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Anthropic 禁止用 Claude 研發密碼破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
+    "date": "2026-12-09 11:50:55"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/microsoft-ai-safety-cant-wait-congress/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
+    "date": "2026-12-09 11:46:05"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/ai-powered-physics-engine/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【AI 代理人接手硬體設計】Godela 推 Godel-1，主打補上通用模型缺少的工程推理",
+    "date": "2026-12-09 10:26:15"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/2027-trend-ai-shift/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【2027 TechOrange 趨勢觀察報告】當數據成為資本、AI 成為勞動力，如何建立生產力的新秩序？",
+    "date": "2026-12-09 10:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/ikala-sega-cheng-ai-politics-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "專訪程世嘉：AI 成權力之爭，台廠不能只低調接單，至少配一兩人在華府發聲",
+    "date": "2026-12-09 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/333-robots-meetup-physical-ai-healthcare/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【333 Robots Community Meetup】實體 AI 落地先過模擬關：從長照巡房到非紅零組件庫，台灣機器人業者用數位雙生練兵",
+    "date": "2026-12-09 08:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/09/china-ai-compute-southeast-asia-moore-threads/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】中企估使用東南亞六成算力！中國摩爾線程完成 2 萬張 GPU 交付",
+    "date": "2026-12-09 05:30:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/08/qualcomm-smart-glasses-chip-strategy/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "AI 代理需要一副眼鏡？高通看好智慧眼鏡成下一個爆款！提供一站式晶片與白牌方案，助眼鏡品牌快速入局",
     "date": "2026-12-08 16:39:07"
@@ -38,40 +73,5 @@
     "link": "https://techorange.com/2026/12/08/vicone-rhc-cve-cybersecurity/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "解析機器人漏洞如何串成攻擊路徑，VicOne 擴充 Physical AI 漏洞資料庫逾 1,100 筆紀錄的關鍵資訊",
     "date": "2026-12-08 09:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/google-commitment-tuning-reasoning-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "不必先寫逐步解題範例，Google 提「承諾調校」只用問答對訓練推理模型",
-    "date": "2026-12-08 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/ai-neocloud-capex-cut-micron-nand/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】AI 新興雲端投資預測大砍四成！美光淡出手機 NAND，長江存儲出貨年增近 50%",
-    "date": "2026-12-08 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/07/inbolt-vision-inside-ur-controller/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "省掉工業電腦！Inbolt 3D 視覺引導直接裝進優傲 UR 第七代控制器",
-    "date": "2026-12-07 18:18:35"
-  },
-  {
-    "link": "https://techorange.com/2026/12/07/youtube-tidal-ai-music-crackdown/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "串流平台 AI 歌曲路線分歧：YouTube 停發訂閱分潤不封殺，Tidal 全面禁止上架",
-    "date": "2026-12-07 16:23:57"
-  },
-  {
-    "link": "https://techorange.com/2026/12/07/urban-outfitters-ai-cost/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "打樣前就看見成本：美零售集團 Urban Outfitters 導入 AI，把毛利評估提前到設計階段",
-    "date": "2026-12-07 14:56:21"
-  },
-  {
-    "link": "https://techorange.com/2026/12/07/nadella-two-frontiers-cost-to-outcome/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "微軟執行長納德拉：選 AI 別只追最強模型，先問每項任務「值得多少智慧」",
-    "date": "2026-12-07 14:00:08"
-  },
-  {
-    "link": "https://techorange.com/2026/12/07/heypcb-circuit-world-open-source-pcbs/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "HeyPCB 要讓電路板像 GitHub 程式碼一樣 Fork，逾 4 萬個設計可用 AI 改版",
-    "date": "2026-12-07 12:57:05"
   }
 ]

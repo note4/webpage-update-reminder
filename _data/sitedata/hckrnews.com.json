@@ -1,57 +1,67 @@
 [
   {
-    "link": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-    "title": "[英] Why I worry about superhuman AI persuasion",
+    "link": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+    "title": "[英] Apple launches iPhone which can be restricted remotely for missed payments",
     "date": "2026-12-09"
   },
   {
-    "link": "https://www.nianticspatial.com/blog/vega",
-    "title": "[英] Vega",
+    "link": "https://github.com/google/anneal",
+    "title": "[英] Anneal – Formal verification for Rust programs in Lean 4",
     "date": "2026-12-09"
   },
   {
-    "link": "https://arxiv.org/abs/2611.27112",
-    "title": "[英] Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+    "link": "https://twitter.com/paulmillr/status/2129049156719427881",
+    "title": "[英] Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
     "date": "2026-12-09"
   },
   {
-    "link": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
-    "title": "[英] Every infra tool eventually hosts a Minecraft server",
+    "link": "https://saariproject.web.illinois.edu/",
+    "title": "[英] The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
     "date": "2026-12-09"
   },
   {
-    "link": "https://github.com/riseandignite/minimail",
-    "title": "[英] Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "link": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+    "title": "[英] AI made me quit my developer career",
     "date": "2026-12-09"
   },
   {
-    "link": "https://github.com/olegantonyan/discfw",
-    "title": "[英] Show HN: FiiO Snowsky Disc player custom firmware",
+    "link": "https://ipinfo.io/blog/state-of-the-internet-2026",
+    "title": "[英] Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
     "date": "2026-12-09"
   },
   {
-    "link": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-    "title": "[英] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "title": "[英] GameStop exits its entire Bitcoin position at below purchase price",
     "date": "2026-12-09"
   },
   {
-    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "title": "[英] Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "link": "https://melmagazine.com/en-us/story/mudflap-girl",
+    "title": "[英] The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
     "date": "2026-12-09"
   },
   {
-    "link": "https://neatread.net/the-dangerous-idea-that-we-can-just-replace-someone-if-they-are-not-up-to-the-expectation",
-    "title": "[英] The dangerous idea that we can just replace someone",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "title": "[英] Cloudflare CLI (cf) 1.0 is now generally available",
     "date": "2026-12-09"
   },
   {
-    "link": "https://openrouter.ai/state-of-ai/2026",
-    "title": "[英] State of AI 2026 by OpenRouter",
+    "link": "https://news.ycombinator.com/item?id=50779728",
+    "title": "[英] Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
     "date": "2026-12-09"
   },
   {
-    "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-    "title": "[英] Frank Miller, Comic Book Titan, Dies at 69",
+    "link": "https://kaverennedy.substack.com/p/repair-vs-replace",
+    "title": "[英] Repair vs. Replace",
+    "date": "2026-12-09"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50815150",
+    "title": "[英] undefined",
+    "date": "2026-12-09"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50764333",
+    "title": "[英] undefined",
     "date": "2026-12-09"
   },
   {
@@ -60,18 +70,8 @@
     "date": "2026-12-09"
   },
   {
-    "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-    "title": "[英] The EU is sneaking Chat Control mass surveillance through the backdoor",
-    "date": "2026-12-09"
-  },
-  {
-    "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-    "title": "[英] Life has seven secrets but I can only remember one at a time",
-    "date": "2026-12-09"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "title": "[英] Nano Banana 3",
+    "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "title": "[英] After the Lead Detonation in Iowa",
     "date": "2026-12-09"
   }
 ]
