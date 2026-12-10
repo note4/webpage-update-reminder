@@ -1,5 +1,10 @@
 [
   {
+    "link": "https://blog.google/intl/zh-tw/products/cloud/scaling-the-gemini-agent-for-every-business/",
+    "title": "為所有企業擴展 Gemini 代理",
+    "date": "2026-12-10 17:30:00"
+  },
+  {
     "link": "https://blog.google/intl/zh-tw/products/explore-get-answers/-nano-banana-3/",
     "title": "推出 Nano Banana 3 與全面升級的 Gemini 圖片創作體驗",
     "date": "2026-12-10 00:00:00"
@@ -68,10 +73,5 @@
     "link": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini/",
     "title": "Google Cloud 推出 Gemini 代理",
     "date": "2026-10-09 04:00:00"
-  },
-  {
-    "link": "https://blog.google/intl/zh-tw/products/explore-get-answers/youtube-brandcast-2026/",
-    "title": "YouTube Brandcast 2026：超越影音的生活地圖與 6 項新功能",
-    "date": "2026-10-07 20:00:00"
   }
 ]

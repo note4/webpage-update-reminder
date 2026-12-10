@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://techorange.com/2026/12/10/oecd-ai-literacy-framework-for-primary-and-secondary-education-tw/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "《中小學 AI 素養框架》中文版首度發表，全國 Hour of AI 正式啟動",
+    "date": "2026-12-10 13:48:21"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/meta-launches-muse-personal-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Meta 個人 AI 代理 Muse 登台！傳訊息就能購物、訂位、排行程，寄信下單前怎麼把關？",
+    "date": "2026-12-10 13:47:43"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/rivian-d2-uber-robotaxi/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Rivian 為 Uber 打造無人計程車 D2：拿掉手套箱防遺落、車門會自己關",
+    "date": "2026-12-10 13:26:17"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/ai-coworkers-get-company-email-accounts/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 同事有公司信箱，但員工資料預設零存取：Gemini 代理進駐 Workspace，授權要像帶新人",
+    "date": "2026-12-10 12:42:35"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/microsoft-iis-aspnet-nemesiis-rce/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "微軟 IIS 重大漏洞 NemesIIS 修補公布數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？",
+    "date": "2026-12-10 11:54:28"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/cio-ciso-convergence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【2027 年資訊長工作重點】集中投資少數流程、依任務挑模型，與財務部門共管 AI 支出",
+    "date": "2026-12-10 10:10:58"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/openrouter-token-usage-surges-25x/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "OpenRouter 報告：token 單價今年跌 84%，關鍵竟不是廠商降價",
+    "date": "2026-12-10 09:26:37"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/amazon-rivr-delivery-robots-austin-test/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "亞馬遜睽違 4 年重測送貨機器人，這次有何不同？輪足機器人和送貨員分工送包裹上門",
+    "date": "2026-12-10 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/samsung-ai-cooling-acquisition-taiwan-drone-exports/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】三星砸 145 億美元搶攻 AI 資料中心冷卻市場！台灣無人機出口首破百億",
+    "date": "2026-12-10 05:30:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/09/taiwan-robotics-conference-total-solution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "「今年是機器人爆發的一年。」數發部次長楊佳玲：台灣要從零組件供應轉型整體解決方案提供者",
     "date": "2026-12-09 13:49:50"
@@ -28,50 +73,5 @@
     "link": "https://techorange.com/2026/12/09/ai-powered-physics-engine/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【AI 代理人接手硬體設計】Godela 推 Godel-1，主打補上通用模型缺少的工程推理",
     "date": "2026-12-09 10:26:15"
-  },
-  {
-    "link": "https://techorange.com/2026/12/09/2027-trend-ai-shift/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【2027 TechOrange 趨勢觀察報告】當數據成為資本、AI 成為勞動力，如何建立生產力的新秩序？",
-    "date": "2026-12-09 10:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/09/ikala-sega-cheng-ai-politics-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "專訪程世嘉：AI 成權力之爭，台廠不能只低調接單，至少配一兩人在華府發聲",
-    "date": "2026-12-09 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/09/333-robots-meetup-physical-ai-healthcare/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【333 Robots Community Meetup】實體 AI 落地先過模擬關：從長照巡房到非紅零組件庫，台灣機器人業者用數位雙生練兵",
-    "date": "2026-12-09 08:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/09/china-ai-compute-southeast-asia-moore-threads/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】中企估使用東南亞六成算力！中國摩爾線程完成 2 萬張 GPU 交付",
-    "date": "2026-12-09 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/qualcomm-smart-glasses-chip-strategy/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 代理需要一副眼鏡？高通看好智慧眼鏡成下一個爆款！提供一站式晶片與白牌方案，助眼鏡品牌快速入局",
-    "date": "2026-12-08 16:39:07"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/ogilvy-caa-ai-echo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "明星 AI 分身不是拿到就能用：奧美、CAA 如何管理廣告授權與審核權限？",
-    "date": "2026-12-08 14:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/tallest-humanoid-robot-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "號稱全球最高人形機器人！成都「鴻鵠 II」身高 2.05 公尺、負載逾 50 公斤，瞄準基建重載作業",
-    "date": "2026-12-08 13:33:55"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/nvidia-mellanox-china-deal-deepseek/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "黃仁勳證實與北京有「非公開協議」，外媒指 DeepSeek 靠 Mellanox 彌補 H800 限制",
-    "date": "2026-12-08 13:22:58"
-  },
-  {
-    "link": "https://techorange.com/2026/12/08/interoperable-context-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "換 AI 代理不必重建脈絡？OpenAI、微軟、NVIDIA 加入 Notion 互通倡議",
-    "date": "2026-12-08 12:17:42"
   }
 ]

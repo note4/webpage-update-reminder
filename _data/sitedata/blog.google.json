@@ -1,5 +1,20 @@
 [
   {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+    "title": "[英] These organizations are applying AI to climate and nature solutions",
+    "date": "2026-12-10 10:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "title": "[英] Raising the bar on quality in Gemini Notebook",
+    "date": "2026-12-10 07:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "title": "[英] Try your Google AI Ultra plan in eligible coding agents",
+    "date": "2026-12-10 06:30:00"
+  },
+  {
     "link": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
     "title": "[英] Partnering with scientists and clinicians to advance cancer research",
     "date": "2026-12-10 01:00:00"
@@ -35,24 +50,19 @@
     "date": "2026-12-09 19:30:00"
   },
   {
-    "link": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
-    "title": "[英] How people searched in new ways in 2026",
+    "link": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+    "title": "[英] Year in Search 2026: Explore this year’s top trending searches.",
     "date": "2026-12-09 16:01:00"
   },
   {
-    "link": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
-    "title": "[英] Year in Search 2026: Explore this year’s top trending searches.",
+    "link": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+    "title": "[英] How people searched in new ways in 2026",
     "date": "2026-12-09 16:01:00"
   },
   {
     "link": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
     "title": "[英] We’re welcoming new neighbors to London’s Platform 37 offices.",
     "date": "2026-12-09 16:00:00"
-  },
-  {
-    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "title": "[英] Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "date": "2026-12-09 01:00:00"
   },
   {
     "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
@@ -62,16 +72,6 @@
   {
     "link": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
     "title": "[英] Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
-    "date": "2026-12-09 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-    "title": "[英] Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-    "date": "2026-12-09 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "title": "[英] Nano Banana 3 brings precise creative control to your images",
     "date": "2026-12-09 01:00:00"
   }
 ]
