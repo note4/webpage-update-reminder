@@ -1,5 +1,10 @@
 [
   {
+    "link": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+    "title": "[英] Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+    "date": "2026-12-11 11:00:00"
+  },
+  {
     "link": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
     "title": "[英] Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
     "date": "2026-12-11 07:00:00"
@@ -15,11 +20,6 @@
     "date": "2026-12-11 01:00:00"
   },
   {
-    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "title": "[英] Search Live adds new visual responses for your voice conversations.",
-    "date": "2026-12-11 01:00:00"
-  },
-  {
     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
     "title": "[英] New updates to SynthID Detector",
     "date": "2026-12-11 01:00:00"
@@ -27,11 +27,6 @@
   {
     "link": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
     "title": "[英] UCP checkout expands across Google and more platforms",
-    "date": "2026-12-11 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-    "title": "[英] Hand off more to-dos with new connected apps in Gemini.",
     "date": "2026-12-11 01:00:00"
   },
   {
@@ -45,8 +40,18 @@
     "date": "2026-12-11 01:00:00"
   },
   {
+    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "title": "[英] Search Live adds new visual responses for your voice conversations.",
+    "date": "2026-12-11 01:00:00"
+  },
+  {
     "link": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
     "title": "[英] Spark new demand in 2027 with December’s Demand Gen Drop.",
+    "date": "2026-12-11 01:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "title": "[英] Hand off more to-dos with new connected apps in Gemini.",
     "date": "2026-12-11 01:00:00"
   },
   {
@@ -68,10 +73,5 @@
     "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
     "title": "[英] How we’re supporting a quantum-ready workforce in Illinois.",
     "date": "2026-12-10 20:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-    "title": "[英] These organizations are applying AI to climate and nature solutions",
-    "date": "2026-12-10 10:00:00"
   }
 ]
