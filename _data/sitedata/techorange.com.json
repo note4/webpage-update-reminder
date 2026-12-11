@@ -1,13 +1,23 @@
 [
   {
-    "link": "https://techorange.com/2026/12/10/oecd-ai-literacy-framework-for-primary-and-secondary-education-tw/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "《中小學 AI 素養框架》中文版首度發表，全國 Hour of AI 正式啟動",
-    "date": "2026-12-10 13:48:21"
+    "link": "https://techorange.com/2026/12/11/jcrew-anthropic-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "一個 AI 造型師、4 款 Claude 模型：美國時裝品牌 J.Crew 如何讓網購像跟門市造型師對話？",
+    "date": "2026-12-11 06:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/11/nscale-ai-financing-broadcom-chip-demand/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】AI 算力投資出現分化！Nscale 資料中心融資受阻、博通上修 AI 晶片營收預測",
+    "date": "2026-12-11 05:30:00"
   },
   {
     "link": "https://techorange.com/2026/12/10/meta-launches-muse-personal-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Meta 個人 AI 代理 Muse 登台！傳訊息就能購物、訂位、排行程，寄信下單前怎麼把關？",
     "date": "2026-12-10 13:47:43"
+  },
+  {
+    "link": "https://techorange.com/2026/12/10/oecd-ai-literacy-framework-for-primary-and-secondary-education-tw/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "《中小學 AI 素養框架》中文版首度發表，全國 Hour of AI 正式啟動",
+    "date": "2026-12-10 13:45:00"
   },
   {
     "link": "https://techorange.com/2026/12/10/rivian-d2-uber-robotaxi/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -46,7 +56,7 @@
   },
   {
     "link": "https://techorange.com/2026/12/09/taiwan-robotics-conference-total-solution/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "「今年是機器人爆發的一年。」數發部次長楊佳玲：台灣要從零組件供應轉型整體解決方案提供者",
+    "title": "2026 台灣機器人年會登場：產業從零組件邁向「整體解決方案」",
     "date": "2026-12-09 13:49:50"
   },
   {
@@ -63,15 +73,5 @@
     "link": "https://techorange.com/2026/12/09/anthropic-bans-claude-cryptanalysis-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Anthropic 禁止用 Claude 研發密碼學破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
     "date": "2026-12-09 11:50:55"
-  },
-  {
-    "link": "https://techorange.com/2026/12/09/microsoft-ai-safety-cant-wait-congress/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
-    "date": "2026-12-09 11:46:05"
-  },
-  {
-    "link": "https://techorange.com/2026/12/09/ai-powered-physics-engine/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【AI 代理人接手硬體設計】Godela 推 Godel-1，主打補上通用模型缺少的工程推理",
-    "date": "2026-12-09 10:26:15"
   }
 ]
