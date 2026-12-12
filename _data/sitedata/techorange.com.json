@@ -1,5 +1,10 @@
 [
   {
+    "link": "https://techorange.com/2026/12/12/global-banking-annual-review/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【麥肯錫 2026 全球銀行業報告】純網銀與 AI 代理雙重夾擊，傳統銀行須建構機構智慧、升級即時風控防線",
+    "date": "2026-12-12 06:29:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/11/digital-euro-deal-challenges-visa-mastercard/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "盼降低Visa、Mastercard依賴，數位歐元協議出爐：10歐元以下免商家手續費，銀行與支付業者受何影響？",
     "date": "2026-12-11 14:56:52"
@@ -68,10 +73,5 @@
     "link": "https://techorange.com/2026/12/10/ai-coworkers-get-company-email-accounts/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "AI 同事有公司信箱，但員工資料預設零存取：Gemini 代理進駐 Workspace，授權要像帶新人",
     "date": "2026-12-10 12:42:35"
-  },
-  {
-    "link": "https://techorange.com/2026/12/10/microsoft-iis-aspnet-nemesiis-rce/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "微軟 IIS 重大漏洞 NemesIIS 修補公布數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？",
-    "date": "2026-12-10 11:54:28"
   }
 ]

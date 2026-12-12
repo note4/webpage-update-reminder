@@ -1,5 +1,15 @@
 [
   {
+    "link": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+    "title": "[英] 14 of the top Nano Banana trends of 2026",
+    "date": "2026-12-12 01:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+    "title": "[英] 10 years of showing our work in health and AI",
+    "date": "2026-12-12 01:00:00"
+  },
+  {
     "link": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
     "title": "[英] Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
     "date": "2026-12-11 11:00:00"
@@ -15,8 +25,18 @@
     "date": "2026-12-11 02:00:00"
   },
   {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "title": "[英] Hand off more to-dos with new connected apps in Gemini.",
+    "date": "2026-12-11 01:00:00"
+  },
+  {
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "title": "[英] Accurate, robust transcription for real-world audio",
+    "date": "2026-12-11 01:00:00"
+  },
+  {
+    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "title": "[英] Search Live adds new visual responses for your voice conversations.",
     "date": "2026-12-11 01:00:00"
   },
   {
@@ -40,24 +60,9 @@
     "date": "2026-12-11 01:00:00"
   },
   {
-    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "title": "[英] Search Live adds new visual responses for your voice conversations.",
-    "date": "2026-12-11 01:00:00"
-  },
-  {
     "link": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
     "title": "[英] Spark new demand in 2027 with December’s Demand Gen Drop.",
     "date": "2026-12-11 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-    "title": "[英] Hand off more to-dos with new connected apps in Gemini.",
-    "date": "2026-12-11 01:00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "title": "[英] Our work with the Farm Bureau to support U.S. farmers",
-    "date": "2026-12-11 00:00:00"
   },
   {
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
@@ -65,13 +70,8 @@
     "date": "2026-12-11 00:00:00"
   },
   {
-    "link": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-    "title": "[英] Intelligent eyewear is here: 10 ways to get the most out of your frames",
-    "date": "2026-12-10 22:00:00"
-  },
-  {
-    "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
-    "title": "[英] How we’re supporting a quantum-ready workforce in Illinois.",
-    "date": "2026-12-10 20:00:00"
+    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "title": "[英] Our work with the Farm Bureau to support U.S. farmers",
+    "date": "2026-12-11 00:00:00"
   }
 ]

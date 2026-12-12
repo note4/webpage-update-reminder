@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "title": "[英] Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "date": "2026-12-12 08:11:21"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "title": "[英] SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "date": "2026-12-12 04:57:05"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "title": "[英] Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "date": "2026-12-12 02:35:40"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+    "title": "[英] Threads gets its own version of Instagram’s ‘Close Friends’",
+    "date": "2026-12-12 01:45:13"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "title": "[英] SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "date": "2026-12-12 00:10:27"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "title": "[英] Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "date": "2026-12-12 00:05:06"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "title": "[英] Jensen Huang had another bad day in Congress",
+    "date": "2026-12-11 23:59:27"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
     "title": "[英] AI agent Instinct rolls out its own app ahead of WhatsApp removal",
     "date": "2026-12-11 15:41:20"
@@ -20,8 +55,8 @@
     "date": "2026-12-11 07:08:36"
   },
   {
-    "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-    "title": "[英] StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+    "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+    "title": "[英] StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
     "date": "2026-12-11 06:56:36"
   },
   {
@@ -38,40 +73,5 @@
     "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
     "title": "[英] Here is Jensen Huang’s plan to stop Nvidia chip diversion",
     "date": "2026-12-11 05:20:03"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "title": "[英] Google engineer resigns over ‘reckless pace of AI development’",
-    "date": "2026-12-11 05:14:59"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-    "title": "[英] AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-    "date": "2026-12-11 05:09:57"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-    "title": "[英] FBI data breach exposed personal information of 100,000 people, lawmaker says",
-    "date": "2026-12-11 05:09:39"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-    "title": "[英] Allstate’s website is down again, while agents complain of continued outages",
-    "date": "2026-12-11 03:18:10"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "title": "[英] Gemini in Chrome can now automatically apply saved AI skills",
-    "date": "2026-12-11 02:49:39"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-    "title": "[英] Google updates its shopping protocol to let users buy directly from YouTube ads",
-    "date": "2026-12-11 01:00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "title": "[英] Instinct brings its AI agent to Google Messages with RCS support",
-    "date": "2026-12-11 00:39:55"
   }
 ]
