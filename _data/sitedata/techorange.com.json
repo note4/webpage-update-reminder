@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://techorange.com/2026/12/14/ai-macys-neighborhood-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "如何讓每一分庫存發揮價值？拆解 Macy’s 與 Bed Bath &amp; Beyond 母公司的 AI 策略",
+    "date": "2026-12-14 18:02:30"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/mih-consortium-ai-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "台灣機器智能產業協會成立，推動台灣從硬體供應者升級為機器智能創新提供者",
+    "date": "2026-12-14 18:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/anthropic-survey-global-ai-attitudes-split/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Anthropic 訪談 49 萬 Claude 使用者：富裕國家更重 AI 安全，低收入國家更在意價格",
+    "date": "2026-12-14 15:51:28"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/ai-hacking-agents-video-game-decoys-tracebit/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 攻擊代理攻到一半跑去打電動？Tracebit 實驗：遊戲誘餌替防守方爭取偵測時間",
+    "date": "2026-12-14 15:10:32"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/apple-plans-six-iphones-in-one-year/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "iPhone 20 週年！蘋果傳推史上最大新品潮：一年 6 款 iPhone、4 類 AI 新裝置，Siri 成主軸",
+    "date": "2026-12-14 12:46:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/shanghai-ai-model-chen-jining-probe/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "中國 2 家 AI 新創傳暫停上市、上海市委書記遭調查：地方國資扶植 AI 的政商風險浮現",
+    "date": "2026-12-14 12:05:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/lineworks-ai-2/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "「讓員工在不知不覺中就用上 AI。」LINE WORKS 執行長島岡岳史把企業 AI 拉到第一線工作現場",
+    "date": "2026-12-14 11:18:44"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/enterprise-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【產業專用 AI 該何時上場】從術語、內部資料到稽核紀錄，業界主管提出判斷訊號",
+    "date": "2026-12-14 09:52:17"
+  },
+  {
+    "link": "https://techorange.com/2026/12/14/ai-agent-without-engineer-zenzap/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【不寫程式也能建 AI 代理】Zenzap 讓一般員工自建代理，不必再排隊等 IT 部門",
+    "date": "2026-12-14 09:21:54"
+  },
+  {
     "link": "https://techorange.com/2026/12/14/ml-kem-post-quantum-key-exchange-adoption/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Steam、企業 VPN 陸續支援 ML-KEM，混合式後量子金鑰交換能多一層保障嗎？退回機制是關鍵",
     "date": "2026-12-14 08:10:00"
@@ -28,50 +73,5 @@
     "link": "https://techorange.com/2026/12/11/claude-explore-artifacts-beta/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "別的團隊做過同款 AI 工具？Claude Explore 頁面讓同事打造的工具在公司內找得到、能複製改用",
     "date": "2026-12-11 13:46:52"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/vapor-panda-artex-290-organizations/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "中國關聯駭客可能 1 人指揮 AI 代理，鎖定約 290 個組織，台灣半導體、航運業也在也在目標名單",
-    "date": "2026-12-11 11:58:38"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/niantic-spatial-launches-vega-3d-mapping/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "360 度相機繞一圈、幾分鐘重建廠區 3D 地圖：寶可夢 GO 開發商分拆公司推 Vega",
-    "date": "2026-12-11 11:54:01"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/cathaylife-fitback-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "國泰人壽「FitBack 健康吧」不只陪你走路，飲食拍拍、健康任務打造您的健康日常",
-    "date": "2026-12-11 11:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/ai-vs-saas-for-company-in-6-steps/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 會讓 SaaS 過時嗎？專家提 6 步驟，幫中小企業判斷該買軟體還是自己開發",
-    "date": "2026-12-11 10:12:58"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/mit-buys-google-quantum-computer/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Google 量子電腦將首度進駐客戶場域，MIT 簽多年期商業合約，預計 2028 年啟用",
-    "date": "2026-12-11 09:04:30"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/reflection-robotics-rm-1/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Reflection Robotics 推 RM-1 模型，稱既有手臂從單次示範學會電子組裝",
-    "date": "2026-12-11 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/jcrew-anthropic-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "一個 AI 造型師、4 款 Claude 模型：美國時裝品牌 J.Crew 如何讓網購像跟門市造型師對話？",
-    "date": "2026-12-11 06:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/nscale-ai-financing-broadcom-chip-demand/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】AI 算力投資出現分化！Nscale 資料中心融資受阻、博通上修 AI 晶片營收預測",
-    "date": "2026-12-11 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/10/meta-launches-muse-personal-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Meta 個人 AI 代理 Muse 登台！傳訊息就能購物、訂位、排行程，寄信下單前怎麼把關？",
-    "date": "2026-12-10 13:47:43"
   }
 ]
