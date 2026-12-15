@@ -1,5 +1,70 @@
 [
   {
+    "link": "https://techorange.com/2026/12/15/syntec-ai-robot-motion-control/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "打造 AI 機器人「小腦」──新代科技以 CNC 運動控制加速 Physical AI 落地",
+    "date": "2026-12-15 17:45:50"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/ai-agents-become-new-hacker-targets/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 代理成駭客新目標，Fortinet：2027 攻防核心在「身分」，企業應先盤點 AI 權限",
+    "date": "2026-12-15 17:24:25"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/siraya-dify-arize-tidb-risingwave-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "SIRAYA 攜手 Dify、Arize AI、TiDB、RisingWave，拆解 AI Agent 從 POC 到量產的關鍵",
+    "date": "2026-12-15 15:11:23"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/cloudmile-gcp-agentic-data-cloud/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "從交易監控到主動式金融防詐，CloudMile 萬里雲運用 GCP Agentic Data Cloud 打造智能詐欺偵測平台",
+    "date": "2026-12-15 14:30:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/google-gemini-agent-redesign-muse-dots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Google 七個月三度改版 Gemini 代理，以 Gmail 生態迎戰 Muse、Dots",
+    "date": "2026-12-15 13:40:43"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/openai-skydive-realtime-computer-use/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "OpenAI 推 Skydive 串流整個 Mac 桌面、邊聽指令邊操作，未提供個別視窗遮蔽",
+    "date": "2026-12-15 11:56:01"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/newell-brands-coleman-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Coleman 母公司如何用 AI 做設計？Newell Brands：AI 加速發想，最後仍靠「用眼睛聆聽」",
+    "date": "2026-12-15 10:56:40"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/hennies-aiagent-gpu/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "建立不上網的私人大型 AI 模型，規劃工作站時要注意的事",
+    "date": "2026-12-15 10:26:50"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/ai-vibe-manufacturing-figuring-out/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【從氛圍編碼走向氛圍製造】一般人也能用 AI 設計實體產品，但生產會碰上哪些難題？",
+    "date": "2026-12-15 09:07:11"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/sandisk-ai-tokenomics-2030-kv-cache/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【用 Tokenomics 算 AI 的未來】SanDisk 估 2030 年 Token 產出成長逾 60 倍，但 Token 多不等於工作做得多",
+    "date": "2026-12-15 09:06:58"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/amazon-fauna-sprout-home-robot-early/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "人形機器人爬得了 38 層樓，卻挑錯一罐飲料：亞馬遜第二次挑戰家用機器人的卡關點",
+    "date": "2026-12-15 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/1hmx-launches-nexus-humanoid-robot-training/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "人形機器人訓練，生物力學比外觀擬真更重要？1HMX 推 Nexus，以少量真人示範擴充訓練資料",
+    "date": "2026-12-15 08:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/15/woolworths-cyberattack-sales-loss/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】澳洲最大超市遭網攻，6 天少賣約新台幣 40 億元",
+    "date": "2026-12-15 05:30:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/14/ai-macys-neighborhood-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "如何讓每一分庫存發揮價值？拆解 Macy’s 與 Bed Bath &amp; Beyond 母公司的 AI 策略",
     "date": "2026-12-14 18:02:30"
@@ -8,70 +73,5 @@
     "link": "https://techorange.com/2026/12/14/mih-consortium-ai-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "台灣機器智能產業協會成立，推動台灣從硬體供應者升級為機器智能創新提供者",
     "date": "2026-12-14 18:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/anthropic-survey-global-ai-attitudes-split/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Anthropic 訪談 49 萬 Claude 使用者：富裕國家更重 AI 安全，低收入國家更在意價格",
-    "date": "2026-12-14 15:51:28"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/ai-hacking-agents-video-game-decoys-tracebit/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 攻擊代理攻到一半跑去打電動？Tracebit 實驗：遊戲誘餌替防守方爭取偵測時間",
-    "date": "2026-12-14 15:10:32"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/apple-plans-six-iphones-in-one-year/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "iPhone 20 週年！蘋果傳推史上最大新品潮：一年 6 款 iPhone、4 類 AI 新裝置，Siri 成主軸",
-    "date": "2026-12-14 12:46:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/shanghai-ai-model-chen-jining-probe/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "中國 2 家 AI 新創傳暫停上市、上海市委書記遭調查：地方國資扶植 AI 的政商風險浮現",
-    "date": "2026-12-14 12:05:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/lineworks-ai-2/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "「讓員工在不知不覺中就用上 AI。」LINE WORKS 執行長島岡岳史把企業 AI 拉到第一線工作現場",
-    "date": "2026-12-14 11:18:44"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/enterprise-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【產業專用 AI 該何時上場】從術語、內部資料到稽核紀錄，業界主管提出判斷訊號",
-    "date": "2026-12-14 09:52:17"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/ai-agent-without-engineer-zenzap/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【不寫程式也能建 AI 代理】Zenzap 讓一般員工自建代理，不必再排隊等 IT 部門",
-    "date": "2026-12-14 09:21:54"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/ml-kem-post-quantum-key-exchange-adoption/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Steam、企業 VPN 陸續支援 ML-KEM，混合式後量子金鑰交換能多一層保障嗎？退回機制是關鍵",
-    "date": "2026-12-14 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/google-smart-glasses-review-gemini/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Google 智慧眼鏡 395 美元起開賣！外媒實測：免手持問 Gemini 表現亮眼，但它有時「聽太久」",
-    "date": "2026-12-14 08:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/14/nvidia-ai-rental-formosa-fubon-ai-infrastructure/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】NVIDIA 擬推 AI 設備租賃新模式！台塑、富邦聯手布局 300 億元 AI 基建",
-    "date": "2026-12-14 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/12/global-banking-annual-review/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【麥肯錫 2026 全球銀行業報告】純網銀與 AI 代理雙重夾擊，傳統銀行須建構機構智慧、升級即時風控防線",
-    "date": "2026-12-12 06:29:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/digital-euro-deal-challenges-visa-mastercard/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "盼降低Visa、Mastercard依賴，數位歐元協議出爐：10歐元以下免商家手續費，銀行與支付業者受何影響？",
-    "date": "2026-12-11 14:56:52"
-  },
-  {
-    "link": "https://techorange.com/2026/12/11/claude-explore-artifacts-beta/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "別的團隊做過同款 AI 工具？Claude Explore 頁面讓同事打造的工具在公司內找得到、能複製改用",
-    "date": "2026-12-11 13:46:52"
   }
 ]
