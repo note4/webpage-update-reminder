@@ -1,5 +1,55 @@
 [
   {
+    "link": "https://dotplane.ai/app",
+    "title": "[英] Show HN: Dotplane, SQL editor with built-in data analysis",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://github.com/FedNazar/KittenRed",
+    "title": "[英] Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "title": "[英] Pangram Bounty Claimed",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://lukstei.com/dsh-plugins/",
+    "title": "[英] Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://whiteboard.build/",
+    "title": "[英] Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
+    "title": "[英] Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://blog.magnolia-ca.eu/hello/",
+    "title": "[英] Magnolia, a free post-quantum CA operated in Europe",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "title": "[英] AI companies said the quiet part out loud",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://www.workatastartup.com/jobs/131519",
+    "title": "[英] Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "title": "[英] Keycloak authentication bypass/account takeover vulnerability",
+    "date": "2026-12-18"
+  },
+  {
     "link": "https://crickets.256.fi/",
     "title": "[英] Crickets: Messages over Sound",
     "date": "2026-12-18"
@@ -22,56 +72,6 @@
   {
     "link": "https://news.ycombinator.com/item?id=50939678",
     "title": "[英] Ask HN: How should I securely shred documents now?",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-    "title": "[英] Google Search now forcing login after 30 results",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-    "title": "[英] Google Search Now Forcing Login After 30 Results – Breaking More Tools",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-    "title": "[英] Sergey Brin's remaking of Google",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://hexagonmath.org/2612.03048v1",
-    "title": "[英] Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-    "title": "[英] Superconductivity in high-pressure hydrides confirmed near the ice point",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://cabrinha.engineering/writing/why-is-youtube-buffering/",
-    "title": "[英] Why is YouTube buffering on my 2 Gbps fiber?",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://thijs.net/posts/epstein-files-unshredded",
-    "title": "[英] Unshredding the Epstein Files",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-    "title": "[英] UK House of Lords to be replaced with elected Senate",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://xkcd.com/3338/",
-    "title": "[英] Internet Friends",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://github.com/jauderho/ffmpeg4apple",
-    "title": "[英] macOS Binaries for FFmpeg",
     "date": "2026-12-18"
   }
 ]
