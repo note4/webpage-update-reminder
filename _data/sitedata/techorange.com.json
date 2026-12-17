@@ -1,5 +1,35 @@
 [
   {
+    "link": "https://techorange.com/2026/12/17/aifian-agentic-commerce-meta-muse/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Meta Muse 登台掀 AI Agent 話題，AIFIAN「伴伴」主打站內下單到貨",
+    "date": "2026-12-17 16:40:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/17/physical-intelligence-launches-pi1-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "不把機器人控制「外掛」在 VLM 上：Physical Intelligence 推 π1，任務時間跨度從前代 39 秒拉到近 7 分鐘",
+    "date": "2026-12-17 16:01:14"
+  },
+  {
+    "link": "https://techorange.com/2026/12/17/fanruan-bi-finebi/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "如何把 BI 資產化為「營運記憶」？帆軟攜手台灣晶技與康那香，拆解企業 AI 的經營地圖與治理邊界",
+    "date": "2026-12-17 15:42:16"
+  },
+  {
+    "link": "https://techorange.com/2026/12/17/mic-2027-top-tech-trends/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "伺服器出貨增15.9%、PC手機雙衰退：資策會MIC 2027 科技十大趨勢，AI排擠效應誰買單？",
+    "date": "2026-12-17 14:56:05"
+  },
+  {
+    "link": "https://techorange.com/2026/12/17/us-states-sue-ai-companies-abnormally-dangerous/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "美國四州起訴 OpenAI 等中美 9 家 AI 公司，要求高風險模型過第三方驗證才能訓練、發布",
+    "date": "2026-12-17 14:18:20"
+  },
+  {
+    "link": "https://techorange.com/2026/12/17/google-gemini-titanium-cyber-model-fairwind-beacon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Google 推資安 AI 模型 Titanium 尋找和修補漏洞，只開放關鍵基礎設施、資安廠商等審核對象",
+    "date": "2026-12-17 12:36:02"
+  },
+  {
     "link": "https://techorange.com/2026/12/17/ai-traffic-order-cyberbiz/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "AI 看見了你的品牌，為何訂單沒跟著來？CYBERBIZ 技術長拆解品牌 2027 下一步",
     "date": "2026-12-17 11:02:42"
@@ -43,35 +73,5 @@
     "link": "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省",
     "date": "2026-12-16 16:58:24"
-  },
-  {
-    "link": "https://techorange.com/2026/12/16/g20-stubb-ai-catastrophe-warning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "芬蘭總統在 G20 示警半年內恐有 AI 災難，稱失控 AI 代理「一定」牽涉其中",
-    "date": "2026-12-16 15:31:33"
-  },
-  {
-    "link": "https://techorange.com/2026/12/16/trend-micro-nemesiis-partner-portal-breach/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "資安大廠也遭 NemesIIS 入侵：趨勢科技修補時發現合作夥伴入口網站帳密外洩",
-    "date": "2026-12-16 12:22:50"
-  },
-  {
-    "link": "https://techorange.com/2026/12/16/anthropic-report-agent-open-tasks-rise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Anthropic 如何管理 4.3 萬個 AI 代理？能將數年工程縮至 5 個月，也有團隊單日請求核准逾 6 萬次",
-    "date": "2026-12-16 12:06:42"
-  },
-  {
-    "link": "https://techorange.com/2026/12/16/amd-micron-kneron-ceos-wired-interview/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AMD CEO Lisa Su、Micron CEO Sanjay 與耐能智慧 CEO 同登 NYSE Wired 專訪",
-    "date": "2026-12-16 10:53:29"
-  },
-  {
-    "link": "https://techorange.com/2026/12/16/2027-tech-team/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【AI 代理人上工】從團隊角色到三條防線，企業導入代理人的重組藍圖",
-    "date": "2026-12-16 10:06:29"
-  },
-  {
-    "link": "https://techorange.com/2026/12/16/sas-idc-marketscape-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "SAS 獲 IDC MarketScape 評選為 2026 年亞太區主權 AI 平台領導者",
-    "date": "2026-12-16 10:00:00"
   }
 ]
