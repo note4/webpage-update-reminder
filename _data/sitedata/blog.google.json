@@ -1,5 +1,10 @@
 [
   {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "title": "[英] What artists taught us about creative tools in 2026",
+    "date": "2026-12-17 22:00:00"
+  },
+  {
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
     "title": "[英] Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "date": "2026-12-17 04:00:00"
@@ -45,11 +50,6 @@
     "date": "2026-12-16 05:00:00"
   },
   {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-    "title": "[英] Introducing Lyria 4 in Google Flow Music",
-    "date": "2026-12-16 02:00:00"
-  },
-  {
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "title": "[英] A more helpful creative agent in Google Flow",
     "date": "2026-12-16 02:00:00"
@@ -57,6 +57,11 @@
   {
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
     "title": "[英] Lyria 4: Evolving music generation into co-production",
+    "date": "2026-12-16 02:00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+    "title": "[英] Introducing Lyria 4 in Google Flow Music",
     "date": "2026-12-16 02:00:00"
   },
   {
@@ -68,10 +73,5 @@
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "title": "[英] How Gemini 4 is helping scientists accelerate their research",
     "date": "2026-12-16 01:30:00"
-  },
-  {
-    "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
-    "title": "[英] Helping AI understand people in their own languages and cultures",
-    "date": "2026-12-16 01:00:00"
   }
 ]
