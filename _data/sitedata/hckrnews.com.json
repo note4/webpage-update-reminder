@@ -1,77 +1,77 @@
 [
   {
+    "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+    "title": "[英] A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+    "title": "[英] One of the Largest Crab Aggregations Ever Recorded [video]",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "title": "[英] Windscribe Is Leaving Canada",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "title": "[英] PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+    "title": "[英] Rilke in Spain and the Spirit World",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://seclists.org/oss-sec/2026/q4/1214",
+    "title": "[英] Linux privilege escalation on every kernel from v4.20",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://bhft.com/blog/quant-with-their-own-book",
+    "title": "[英] A quant with their own book: a story of a trading team",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50927980",
+    "title": "[英] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+    "title": "[英] Canada's Bill C-22 has received royal assent",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+    "title": "[英] CU scientists discover first new land mammal from the US in 8 decades",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50927814",
+    "title": "[英] I don't want your goddamn Claude output",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+    "title": "[英] What Is Entropy? A Measure of Just How Little We Know",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.21142",
+    "title": "[英] Evaluating AI agents on open-ended computer architecture design",
+    "date": "2026-12-17"
+  },
+  {
+    "link": "https://wisdomtable.ai/",
+    "title": "[英] Show HN: I'm 80 and built a wisdom playground with AI",
+    "date": "2026-12-17"
+  },
+  {
     "link": "https://www.php.net/archive/2026.php",
     "title": "[英] Upcoming Critical PHP Security Release",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-    "title": "[英] Finding Shakespeare in a Haystack",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html",
-    "title": "[英] They're Made Out of Meat (1991)",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://timkellogg.me/blog/2026/12/10/zap",
-    "title": "[英] Zap Maintaining stable context size through forgetting",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-    "title": "[英] ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-    "title": "[英] What's using all my System Data on iOS?",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://opencode.ai/status/",
-    "title": "[英] OpenCode – Degraded Performance",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://dev.meta.ai/models/muse-ember",
-    "title": "[英] Muse Ember 1.1",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://sushantdhiman.dev/blog/redis-decode-2/",
-    "title": "[英] How Redis Stays Fast with a Single-Threaded Event Loop",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-    "title": "[英] Xorg-Server 26.1.0",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "title": "[英] Gemini Live 1 and Gemini Live Duplex 1",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://www.ownyourphone.org/",
-    "title": "[英] Own Your Phone Initiative",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/",
-    "title": "[英] Real-time dreamy Cloudscapes with Volumetric Raymarching",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "title": "[英] Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "date": "2026-12-17"
-  },
-  {
-    "link": "https://tactile.earth/cloudburst/",
-    "title": "[英] Show HN: A relief map you can pour water on",
     "date": "2026-12-17"
   }
 ]
