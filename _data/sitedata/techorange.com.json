@@ -1,5 +1,10 @@
 [
   {
+    "link": "https://techorange.com/2026/12/18/best-buy-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 做 80%、設計師收尾 20%：Best Buy 如何重新分配內容產線的人機分工",
+    "date": "2026-12-18 18:12:57"
+  },
+  {
     "link": "https://techorange.com/2026/12/18/claude-voice-quick-write-cross-app/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Claude 新增跨 App 語音擬稿功能，主打不截圖、讀取文字須經授權，和 Skydive 有何不同？",
     "date": "2026-12-18 15:57:11"
@@ -46,7 +51,7 @@
   },
   {
     "link": "https://techorange.com/2026/12/17/physical-intelligence-launches-pi1-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "不把機器人控制「外掛」在 VLM 上：Physical Intelligence 推 π1，任務時間跨度從前代 39 秒拉到近 7 分鐘",
+    "title": "不把機器人控制「外掛」在 VLM 上：Physical Intelligence 推 π1，能處理的任務長度從 39 秒躍升將近 7 分鐘",
     "date": "2026-12-17 16:01:14"
   },
   {
@@ -68,10 +73,5 @@
     "link": "https://techorange.com/2026/12/17/google-gemini-titanium-cyber-model-fairwind-beacon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Google 推資安 AI 模型 Titanium 尋找和修補漏洞，只開放關鍵基礎設施、資安廠商等審核對象",
     "date": "2026-12-17 12:36:02"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/ai-traffic-order-cyberbiz/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 看見了你的品牌，為何訂單沒跟著來？CYBERBIZ 技術長拆解品牌 2027 下一步",
-    "date": "2026-12-17 11:02:42"
   }
 ]
