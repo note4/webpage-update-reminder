@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://support.google.com/mail/answer/17101213?hl=en",
+    "title": "[英] Gmail \"Send as\" for third-party accounts is staying",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://www.pi.website/blog/pi1",
+    "title": "[英] Π1: Expanding the Horizon of Physical Autonomy",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "title": "[英] Mathocalypse Tracker",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://github.com/12123124/0prompt",
+    "title": "[英] 0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://github.com/sriramster/MLIRViz",
+    "title": "[英] MLIR Visualization Tool",
+    "date": "2026-12-18"
+  },
+  {
     "link": "https://dotplane.ai/app",
     "title": "[英] Show HN: Dotplane, SQL editor with built-in data analysis",
     "date": "2026-12-18"
@@ -47,31 +72,6 @@
   {
     "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
     "title": "[英] Keycloak authentication bypass/account takeover vulnerability",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://crickets.256.fi/",
-    "title": "[英] Crickets: Messages over Sound",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.bxfoundry.com/bx3d/",
-    "title": "[英] BX3D Engine for NES",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://openii.gs/",
-    "title": "[英] Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.impulselabs.ai/",
-    "title": "[英] Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50939678",
-    "title": "[英] Ask HN: How should I securely shred documents now?",
     "date": "2026-12-18"
   }
 ]
