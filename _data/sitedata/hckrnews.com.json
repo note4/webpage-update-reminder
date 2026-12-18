@@ -1,5 +1,55 @@
 [
   {
+    "link": "https://arxiv.org/abs/2612.28743",
+    "title": "[英] What Should Students of Machine Learning Still Learn?",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://xahidex.com/blog/pgvector-in-production",
+    "title": "[英] Pgvector in Production: What Nobody Tells You",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+    "title": "[英] The Hacker News Field Sabotage Manual",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "title": "[英] My first hardware project in Shenzhen",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://github.com/jonathanmuller/NoModem",
+    "title": "[英] NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://github.com/web-casa/divemakeup",
+    "title": "[英] Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://www.gr.inc/releases/relic",
+    "title": "[英] Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://meet.hn",
+    "title": "[英] The Hacker News community in your city",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.26424",
+    "title": "[英] Formally Verifying Signal's Security at the Machine-Code Level",
+    "date": "2026-12-18"
+  },
+  {
+    "link": "https://github.com/tczajka/slow-sort",
+    "title": "[英] GCC, Clang and Rust string sorting is quadratically slow",
+    "date": "2026-12-18"
+  },
+  {
     "link": "https://support.google.com/mail/answer/17101213?hl=en",
     "title": "[英] Gmail \"Send as\" for third-party accounts is staying",
     "date": "2026-12-18"
@@ -22,56 +72,6 @@
   {
     "link": "https://github.com/sriramster/MLIRViz",
     "title": "[英] MLIR Visualization Tool",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://dotplane.ai/app",
-    "title": "[英] Show HN: Dotplane, SQL editor with built-in data analysis",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://github.com/FedNazar/KittenRed",
-    "title": "[英] Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "title": "[英] Pangram Bounty Claimed",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://lukstei.com/dsh-plugins/",
-    "title": "[英] Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://whiteboard.build/",
-    "title": "[英] Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
-    "title": "[英] Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://blog.magnolia-ca.eu/hello/",
-    "title": "[英] Magnolia, a free post-quantum CA operated in Europe",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-    "title": "[英] AI companies said the quiet part out loud",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://www.workatastartup.com/jobs/131519",
-    "title": "[英] Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "date": "2026-12-18"
-  },
-  {
-    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "title": "[英] Keycloak authentication bypass/account takeover vulnerability",
     "date": "2026-12-18"
   }
 ]

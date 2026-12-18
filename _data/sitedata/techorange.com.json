@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://techorange.com/2026/12/18/claude-voice-quick-write-cross-app/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Claude 新增跨 App 語音擬稿功能，主打不截圖、讀取文字須經授權，和 Skydive 有何不同？",
+    "date": "2026-12-18 15:57:11"
+  },
+  {
+    "link": "https://techorange.com/2026/12/18/meta-takes-muse-to-enterprises/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Muse 企業版傳 2027 上半年登場！Meta 自建業務團隊、聯手埃森哲、德勤、IBM 搶大企業",
+    "date": "2026-12-18 15:49:25"
+  },
+  {
+    "link": "https://techorange.com/2026/12/18/mistral-5-nano-flash-open-weight-china/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Mistral 5 拿下中國以外開放權重最高分，小模型 Nano 可在單張 GPU 運行、資安可自管",
+    "date": "2026-12-18 12:46:12"
+  },
+  {
+    "link": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Anthropic 推「Claude Conjectures」：公開數百個 AI 生物學猜想，啟動最高 1 億美元補助實驗室驗證！",
+    "date": "2026-12-18 12:16:34"
+  },
+  {
+    "link": "https://techorange.com/2026/12/18/ai-pricing-tools/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "商品究竟該打幾折？從 Gap 到美妝品牌，用 AI 評估降價的必要性",
+    "date": "2026-12-18 10:58:41"
+  },
+  {
     "link": "https://techorange.com/2026/12/18/robinhood-chain-pons-rug-pulls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Robinhood Chain 迷因幣熱潮退燒，熱門平台 Pons 豁免機制遭指控被用來套現",
     "date": "2026-12-18 10:13:05"
@@ -48,30 +73,5 @@
     "link": "https://techorange.com/2026/12/17/ai-traffic-order-cyberbiz/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "AI 看見了你的品牌，為何訂單沒跟著來？CYBERBIZ 技術長拆解品牌 2027 下一步",
     "date": "2026-12-17 11:02:42"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/ai-agents-and-human-expertise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【讓資深員工的經驗傳下去】AI 代理整理工廠換線與檢驗經驗，經人員確認後轉成作業指引",
-    "date": "2026-12-17 10:05:19"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/atlassian-cathaylife-winbond-trendmicro-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "「每個 AI Agent 就是一個員工。」Atlassian 攜手國泰人壽、華邦電子、趨勢科技解析企業 AI 轉型實戰",
-    "date": "2026-12-17 10:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/russia-ai-war-recruitment-anthropic-openai-meta/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Anthropic、OpenAI、Meta 首度聯手揭露俄軍招募騙局：AI 聊天機器人、間諜 App 誘騙外籍求職者上戰場前線",
-    "date": "2026-12-17 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/disney-ai-droid-uses-prerecorded-lines/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "迪士尼與 AWS 打造「實體 AI」角色！AI 不生成對白、只挑預錄台詞進行對話，目標認出回訪遊客",
-    "date": "2026-12-17 08:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/aurotek-robotics-data-center/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "工廠沒有時間陪機器人試錯，和椿打造 250 坪數據採集中心、聯手安格與晶翔",
-    "date": "2026-12-17 06:00:00"
   }
 ]
