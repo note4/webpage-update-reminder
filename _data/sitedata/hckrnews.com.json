@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+    "title": "[英] Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50964278",
+    "title": "[英] undefined",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://calmpilot.ink/",
+    "title": "[英] Big Boy's eReader on an ESP32",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://vale.rocks/posts/unicycle-guide",
+    "title": "[英] The Interactive Guide to Unicycling",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50962809",
+    "title": "[英] Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+    "title": "[英] PureDarwin 2026.12: A Fresh Start",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://mlnews.fyi/",
+    "title": "[英] Show HN: ML News – Hacker News for machine learning related content",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://mylesmarino.com/posts/ibm",
+    "title": "[英] The Missing IBM Slides",
+    "date": "2026-12-19"
+  },
+  {
     "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
     "title": "[英] Making Firecracker Deterministic",
     "date": "2026-12-19"
@@ -15,8 +55,8 @@
     "date": "2026-12-19"
   },
   {
-    "link": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
-    "title": "[英] Pomona College, once a great academic institution, is now run by zombies",
+    "link": "https://news.ycombinator.com/item?id=50960603",
+    "title": "[英] undefined",
     "date": "2026-12-19"
   },
   {
@@ -26,52 +66,12 @@
   },
   {
     "link": "https://opendingo.com/research/2026-11-popular-websites",
-    "title": "[英] 42% of websites that accepted \"Reject all\" still loaded trackers",
+    "title": "[英] “Reject all” didn’t stop tracking on popular websites where the click worked",
     "date": "2026-12-19"
   },
   {
     "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
     "title": "[英] Gitlab.com now supports post-quantum SSH keys",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50962027",
-    "title": "[英] Ask HN: Why doesn't HN have an option for Dark-Mode?",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
-    "title": "[英] The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://github.com/leanmcp/papersolver",
-    "title": "[英] Paper Simulation for Robotics",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-    "title": "[英] 1970s Houseplants",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50960937",
-    "title": "[英] Ask HN: How can one help improve open models?",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "title": "[英] Expanding our safeguards on AI research",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-    "title": "[英] Ultrasonic Investigations in Shopping Centres (2024)",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-    "title": "[英] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
     "date": "2026-12-19"
   }
 ]
