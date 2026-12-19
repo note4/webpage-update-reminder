@@ -1,5 +1,65 @@
 [
   {
+    "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
+    "title": "[英] Making Firecracker Deterministic",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+    "title": "[英] Discord: Enabling Project Phoenix",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "title": "[英] The internet didn't get worse, you just got old",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+    "title": "[英] Pomona College, once a great academic institution, is now run by zombies",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces",
+    "title": "[英] Make More Grayspaces",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://opendingo.com/research/2026-11-popular-websites",
+    "title": "[英] 42% of websites that accepted \"Reject all\" still loaded trackers",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "title": "[英] Gitlab.com now supports post-quantum SSH keys",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50962027",
+    "title": "[英] Ask HN: Why doesn't HN have an option for Dark-Mode?",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+    "title": "[英] The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://github.com/leanmcp/papersolver",
+    "title": "[英] Paper Simulation for Robotics",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+    "title": "[英] 1970s Houseplants",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50960937",
+    "title": "[英] Ask HN: How can one help improve open models?",
+    "date": "2026-12-19"
+  },
+  {
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "title": "[英] Expanding our safeguards on AI research",
     "date": "2026-12-19"
@@ -12,66 +72,6 @@
   {
     "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
     "title": "[英] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://dev.meta.ai/models/muse-video",
-    "title": "[英] Muse Video 2",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-    "title": "[英] DAWG – Generating transformer layers from scratch (interactive paper)",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://arxiv.org/abs/2612.28930",
-    "title": "[英] Next-token prediction in 0.76 milliseconds on a single CPU core",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://arxiv.org/abs/2612.14168",
-    "title": "[英] LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://github.com/Amon0x/noita-eyes",
-    "title": "[英] Solution for Noita's eye messages puzzle",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "title": "[英] Three bugs in Anthropic's verified Rattle parser",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://bongo.cat/",
-    "title": "[英] Bongo Cat",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
-    "title": "[英] Once a year, millions of marine worms rise from American Samoa's reefs",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://immich.app/blog/v4.0.0-release",
-    "title": "[英] Immich v4.0",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://portwatch-vi.xyz/",
-    "title": "[英] GTA VI Now Playable at 30 FPS on Linux",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
-    "title": "[英] Muse Glimmer 1.5",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://subjective.work/blog/piskuit/en.html",
-    "title": "[英] PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
     "date": "2026-12-19"
   }
 ]
