@@ -1,77 +1,77 @@
 [
   {
-    "link": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
-    "title": "[英] Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
-    "date": "2026-12-19"
+    "link": "https://bernsteinbear.com/blog/lsra-datalog/",
+    "title": "[英] Linear scan register allocation in Datalog",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=50964278",
-    "title": "[英] undefined",
-    "date": "2026-12-19"
+    "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "title": "[英] Google releases an open-source tool that reduces coding agent token usage",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://calmpilot.ink/",
-    "title": "[英] Big Boy's eReader on an ESP32",
-    "date": "2026-12-19"
+    "link": "https://twitter.com/AryehDubois/status/2134304218479788331",
+    "title": "[英] Why Anthropic is in panic now",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://vale.rocks/posts/unicycle-guide",
-    "title": "[英] The Interactive Guide to Unicycling",
-    "date": "2026-12-19"
+    "link": "https://justanotherelectronicsblog.com/?p=1331",
+    "title": "[英] Disassembling a ThinkPad 220 from Japan",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=50962809",
-    "title": "[英] Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "date": "2026-12-19"
+    "link": "https://github.com/the-shop/mitnc",
+    "title": "[英] Mitnc – MIT for everyone except Anthropic license",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
-    "title": "[英] PureDarwin 2026.12: A Fresh Start",
-    "date": "2026-12-19"
+    "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "title": "[英] Semantic Versioning Is Dead",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://mlnews.fyi/",
-    "title": "[英] Show HN: ML News – Hacker News for machine learning related content",
-    "date": "2026-12-19"
+    "link": "https://emreed.net/LowTech_Directory",
+    "title": "[英] Low Tech Webring Directory",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://mylesmarino.com/posts/ibm",
-    "title": "[英] The Missing IBM Slides",
-    "date": "2026-12-19"
+    "link": "https://futo.tech",
+    "title": "[英] FUTO",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
-    "title": "[英] Making Firecracker Deterministic",
-    "date": "2026-12-19"
+    "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "title": "[英] Self-hosting your own media considered harmful according to YouTube (2025)",
+    "date": "2026-12-20"
   },
   {
-    "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-    "title": "[英] Discord: Enabling Project Phoenix",
-    "date": "2026-12-19"
+    "link": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+    "title": "[英] Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-    "title": "[英] The internet didn't get worse, you just got old",
-    "date": "2026-12-19"
+    "link": "https://m.slashdot.org/story/459730",
+    "title": "[英] 1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=50960603",
-    "title": "[英] undefined",
-    "date": "2026-12-19"
+    "link": "https://twitter.com/mark_k/status/2134189805395120497",
+    "title": "[英] Anthropic is becoming one of the greatest threats to scientific freedom",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces",
-    "title": "[英] Make More Grayspaces",
-    "date": "2026-12-19"
+    "link": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+    "title": "[英] UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://opendingo.com/research/2026-11-popular-websites",
-    "title": "[英] “Reject all” didn’t stop tracking on popular websites where the click worked",
-    "date": "2026-12-19"
+    "link": "https://github.com/drcode/lisperati-1000-diy",
+    "title": "[英] Lisperati 1000 DIY handheld computer",
+    "date": "2026-12-20"
   },
   {
-    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-    "title": "[英] Gitlab.com now supports post-quantum SSH keys",
-    "date": "2026-12-19"
+    "link": "https://layle.me/posts/contentbomb/",
+    "title": "[英] Pwning the Wii: Contentbomb",
+    "date": "2026-12-20"
   }
 ]

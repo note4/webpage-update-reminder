@@ -1,5 +1,60 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/game/1591594.htm",
+    "title": "从《宝可梦》到《生化危机》：2026年全球“二手”市场最抢手的游戏公布",
+    "date": "2026-12-19 22:12:47"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1591592.htm",
+    "title": "RTX 50系是10系以来采用速度最快的一代GPU 仅仅一年就达到了Steam 10%玩家",
+    "date": "2026-12-19 22:12:42"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591590.htm",
+    "title": "寄出相机手机收到电源线？顺丰同城向王自如致歉",
+    "date": "2026-12-19 22:10:42"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591588.htm",
+    "title": "网易一员工因“泄露敏感信息至外部群聊”被通报开除 官方暂无回应",
+    "date": "2026-12-19 22:10:12"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591586.htm",
+    "title": "微软调整休眠策略:Windows 11 笔记本电量充足时更常瞬间唤醒 电量低时更早休眠",
+    "date": "2026-12-19 22:09:19"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1591584.htm",
+    "title": "80美元医疗显卡也能玩《堡垒之夜》和《反恐精英2》",
+    "date": "2026-12-19 22:08:06"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1591582.htm",
+    "title": "索尼新专利曝光：PS6或借云端AI训练主机端降噪模型 对标英伟达DLSS光线重建",
+    "date": "2026-12-19 22:04:49"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1591580.htm",
+    "title": "《超级马力欧欧银河2》迎来民间原生PC移植版 支持路径追踪、DLSS、HDR与解锁帧率",
+    "date": "2026-12-19 22:01:44"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1591578.htm",
+    "title": "开源工具HedgehogWSI称可将macOS游戏输入延迟降低72%",
+    "date": "2026-12-19 22:00:17"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/science/1591576.htm",
+    "title": "欧洲航天局一致通过新决议 谋求补齐载人航天短板",
+    "date": "2026-12-19 21:59:05"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/science/1591574.htm",
+    "title": "荷兰一名女性冬季进入类冬眠状态 体温最低降至31摄氏度",
+    "date": "2026-12-19 21:58:37"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/game/1591572.htm",
     "title": "《GTA VI》与塞尔达重制版双子星带动美国游戏市场迎来史上最强11月",
     "date": "2026-12-19 19:47:44"
@@ -18,60 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/tech/1591566.htm",
     "title": "王兴持续减持理想汽车：12个交易日套现1.54亿美元",
     "date": "2026-12-19 18:40:12"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591564.htm",
-    "title": "尊界V800调查结果公布后华为和余承东保持沉默 此前曾喊话“正义可能会迟到，但永远不会缺席”",
-    "date": "2026-12-19 18:36:11"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591562.htm",
-    "title": "OpenAI联手Etched AI模型数小时内为陌生芯片写出高效推理软件",
-    "date": "2026-12-19 16:43:35"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591560.htm",
-    "title": "微软收紧Windows驱动认证 2027年下半年起零售设备驱动须通过WHCP认证",
-    "date": "2026-12-19 16:41:56"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1591558.htm",
-    "title": "邮票大小的传感贴片可现场检测食物是否变质",
-    "date": "2026-12-19 16:41:39"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1591556.htm",
-    "title": "美国爱达荷州发现1亿年前鳄类近亲 体型仅有家猫大小",
-    "date": "2026-12-19 16:35:15"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1591554.htm",
-    "title": "中国西南发现两种新马陆 为一桩长期争论的演化谜题提供新证据",
-    "date": "2026-12-19 16:34:18"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591552.htm",
-    "title": "OpenAI将ChatGPT的Skydive功能推向Windows用户 节日期间向Plus套餐免费开放",
-    "date": "2026-12-19 16:32:39"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591550.htm",
-    "title": "从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？",
-    "date": "2026-12-19 16:25:53"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591548.htm",
-    "title": "纽约时报记者：中国开源模型“救活”了硅谷大批AI创业公司",
-    "date": "2026-12-19 16:25:27"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591546.htm",
-    "title": "泡泡玛特美国首家旗舰店开业 段永平现身剪彩",
-    "date": "2026-12-19 16:25:07"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591544.htm",
-    "title": "《自然》盘点AI五大发现：AI也会虚报战功 加串“乱码”答题更准",
-    "date": "2026-12-19 16:24:34"
   }
 ]
