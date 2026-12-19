@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "[英] Expanding our safeguards on AI research",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+    "title": "[英] Ultrasonic Investigations in Shopping Centres (2024)",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "title": "[英] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://dev.meta.ai/models/muse-video",
+    "title": "[英] Muse Video 2",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "title": "[英] DAWG – Generating transformer layers from scratch (interactive paper)",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.28930",
+    "title": "[英] Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.14168",
+    "title": "[英] LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://github.com/Amon0x/noita-eyes",
+    "title": "[英] Solution for Noita's eye messages puzzle",
+    "date": "2026-12-19"
+  },
+  {
+    "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "title": "[英] Three bugs in Anthropic's verified Rattle parser",
+    "date": "2026-12-19"
+  },
+  {
     "link": "https://bongo.cat/",
     "title": "[英] Bongo Cat",
     "date": "2026-12-19"
@@ -27,51 +72,6 @@
   {
     "link": "https://subjective.work/blog/piskuit/en.html",
     "title": "[英] PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://dev.meta.ai/models/muse-glimmer",
-    "title": "[英] Muse Glimmer 30B",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-    "title": "[英] Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
-    "title": "[英] The Issue with Nvidia No One Is Talking About",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/",
-    "title": "[英] Faster Monte Carlo with Rust's Algebraic Floats",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-    "title": "[英] New versions of CockroachDB are going to be closed source",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-    "title": "[英] Redis confirms GitHub breach: Hijacked accounts hit signing key",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-    "title": "[英] I resigned from Google today. I ran the AI interpretability team for 3 years",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
-    "title": "[英] I Love APL and Tacit Programming [video]",
-    "date": "2026-12-19"
-  },
-  {
-    "link": "https://github.com/V3sr/chonk.cpp",
-    "title": "[英] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
     "date": "2026-12-19"
   }
 ]

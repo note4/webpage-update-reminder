@@ -1,5 +1,35 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591492.htm",
+    "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频 新增普通话音色",
+    "date": "2026-12-19 07:28:08"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591490.htm",
+    "title": "Anthropic股价大涨13%连续六日走高 即将纳入纳斯达克100指数",
+    "date": "2026-12-19 07:27:42"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591488.htm",
+    "title": "微软将后量子加密防御目标提前至2027年底",
+    "date": "2026-12-19 07:27:33"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591486.htm",
+    "title": "历时两年法律博弈 Luigi Mangione枪杀联合健康保险CEO获刑35年",
+    "date": "2026-12-19 07:27:24"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591484.htm",
+    "title": "美国航空管理部门新AI工具遭举报 被指增加飞机相撞风险",
+    "date": "2026-12-19 07:26:41"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591482.htm",
+    "title": "EFF呼吁Google允许所有用户关闭搜索中的AI功能 并推出可移除AI模式的浏览器扩展",
+    "date": "2026-12-19 07:23:12"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/science/1591480.htm",
     "title": "NASA“PUNCH”任务首次呈现太阳风的3D影像",
     "date": "2026-12-19 04:52:27"
@@ -43,35 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/tech/1591464.htm",
     "title": "德勤数据泄露事件波及近39万名员工",
     "date": "2026-12-19 00:19:38"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591462.htm",
-    "title": "ChatGPT Dots登陆iPhone、Mac与Apple Watch 新增三项功能",
-    "date": "2026-12-19 00:14:24"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591460.htm",
-    "title": "Linux Mint 27正式发布 Cinnamon桌面迎来完整Wayland支持",
-    "date": "2026-12-19 00:10:40"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591458.htm",
-    "title": "微软将Outlook日历小组件带到iPhone锁屏界面",
-    "date": "2026-12-19 00:09:20"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1591456.htm",
-    "title": "超级火山地下藏着数百立方公里岩浆 新方法可评估喷发风险",
-    "date": "2026-12-18 22:18:47"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591454.htm",
-    "title": "微软被曝早知Windows 11任务管理器CPU显示存在缺陷却仍推送全体用户",
-    "date": "2026-12-18 22:17:15"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591452.htm",
-    "title": "俄罗斯拟对国际移动互联网流量设50GB上限 以打击VPN的运用",
-    "date": "2026-12-18 22:14:59"
   }
 ]
