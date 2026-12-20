@@ -1,5 +1,35 @@
 [
   {
+    "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+    "title": "[英] Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "title": "[英] OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "title": "[英] The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+    "title": "[英] I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://mrbruh.com/zoom/#exploitation",
+    "title": "[英] Finding a zero-day RCE in Zoom's custom video codec",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+    "title": "[英] Fast Software Rendered 3D Graphics in an Interpreted Language",
+    "date": "2026-12-20"
+  },
+  {
     "link": "https://fuckdarioamodei.com",
     "title": "[英] Fuck Dario Amodei",
     "date": "2026-12-20"
@@ -16,7 +46,7 @@
   },
   {
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "title": "[英] Don't Pay Claude API Rates",
+    "title": "[英] Don't pay Claude API rates",
     "date": "2026-12-20"
   },
   {
@@ -42,36 +72,6 @@
   {
     "link": "https://mitxela.com/projects/precision_clock_xl",
     "title": "[英] Precision Clock XL",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50957838",
-    "title": "[英] Show HN: Assert – A new way to review software",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://postcards.olup.me/windward-point",
-    "title": "[英] Digital Watercolors Postcards",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://github.com/marcoarment/flame",
-    "title": "[英] FLAME: Modified LAME MP3 encoder",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-    "title": "[英] Notes from atop the A.I. summit",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "title": "[英] Woman experienced 'hibernation-like' state in winter for more than 30 years",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-    "title": "[英] Linux in the Land of LLMs [video]",
     "date": "2026-12-20"
   }
 ]
