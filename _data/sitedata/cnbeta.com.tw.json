@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/movie/1591616.htm",
+    "title": "Xbox宣布扩大与天空之舞合作 《光环》首部电影与《魔兽》剧集启动开发",
+    "date": "2026-12-20 15:51:15"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591614.htm",
+    "title": "SK海力士称现货价格下跌未传导至合约价格",
+    "date": "2026-12-20 15:50:36"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1591612.htm",
+    "title": "任天堂专利曝光：拟用神经网络为游戏数据做无损压缩 缓解卡带成本压力",
+    "date": "2026-12-20 15:50:17"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591610.htm",
+    "title": "Gemini Helium等模型命名被网友吐槽 Google承诺将改进命名提高辨识度",
+    "date": "2026-12-20 15:45:57"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591608.htm",
+    "title": "Grok Build云端智能体新增macOS虚拟机 Linux版则支持Android模拟器",
+    "date": "2026-12-20 15:45:06"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591606.htm",
+    "title": "曾宣传终身享用的88.com完美邮箱将在1月停止运营 未明确给出退款或补偿说明",
+    "date": "2026-12-20 15:41:53"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591604.htm",
+    "title": "微软在.NET 11中提高指令集最低要求 部分老旧电脑更新软件后可能无法启动",
+    "date": "2026-12-20 15:40:26"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/tech/1591602.htm",
     "title": "Anthropic限制Claude参与大模型研究 引发部分科技界人士质疑",
     "date": "2026-12-20 07:37:52"
@@ -38,40 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/tech/1591588.htm",
     "title": "网易一员工因“泄露敏感信息至外部群聊”被通报开除 官方暂无回应",
     "date": "2026-12-19 22:10:12"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591586.htm",
-    "title": "微软调整休眠策略:Windows 11 笔记本电量充足时更常瞬间唤醒 电量低时更早休眠",
-    "date": "2026-12-19 22:09:19"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/game/1591584.htm",
-    "title": "80美元医疗显卡也能玩《堡垒之夜》和《反恐精英2》",
-    "date": "2026-12-19 22:08:06"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/game/1591582.htm",
-    "title": "索尼新专利曝光：PS6或借云端AI训练主机端降噪模型 对标英伟达DLSS光线重建",
-    "date": "2026-12-19 22:04:49"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/game/1591580.htm",
-    "title": "《超级马力欧欧银河2》迎来民间原生PC移植版 支持路径追踪、DLSS、HDR与解锁帧率",
-    "date": "2026-12-19 22:01:44"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/game/1591578.htm",
-    "title": "开源工具HedgehogWSI称可将macOS游戏输入延迟降低72%",
-    "date": "2026-12-19 22:00:17"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1591576.htm",
-    "title": "欧洲航天局一致通过新决议 谋求补齐载人航天短板",
-    "date": "2026-12-19 21:59:05"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1591574.htm",
-    "title": "荷兰一名女性冬季进入类冬眠状态 体温最低降至31摄氏度",
-    "date": "2026-12-19 21:58:37"
   }
 ]

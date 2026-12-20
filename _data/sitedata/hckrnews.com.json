@@ -1,5 +1,70 @@
 [
   {
+    "link": "https://news.ycombinator.com/item?id=50929628",
+    "title": "[英] The reconstructed Simula 1986 standard is now available",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://twitter.com/coldniko/status/2134318279757865235",
+    "title": "[英] Claude Sabotaged Latest Strata Release",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+    "title": "[英] What If Friday Night Was Anthropic's Move 37?",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://icinganalysis.github.io/the-icing-problem.html",
+    "title": "[英] The Icing Problem",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+    "title": "[英] 5k chariots: the largest chariot battle ever fought",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+    "title": "[英] Evan Czaplicki: Dragging SQL into the '90s [video]",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+    "title": "[英] A cheating scandal at the world stone skimming championship",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://bckomix.substack.com/p/what-were-the-squinkies",
+    "title": "[英] What Were the Squinkies?",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "title": "[英] AMD's Venice SoC: Navigating the Data Canals",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://github.com/gianklug/esp-dect",
+    "title": "[英] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "title": "[英] Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+    "title": "[英] The idea was so cool I just had to try it",
+    "date": "2026-12-20"
+  },
+  {
+    "link": "https://www.daniellitt.com/research-preview/",
+    "title": "[英] Claudnt: A chatbot that refuses every request",
+    "date": "2026-12-20"
+  },
+  {
     "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
     "title": "[英] Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
     "date": "2026-12-20"
@@ -7,71 +72,6 @@
   {
     "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
     "title": "[英] OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "title": "[英] The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
-    "title": "[英] I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://mrbruh.com/zoom/#exploitation",
-    "title": "[英] Finding a zero-day RCE in Zoom's custom video codec",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-    "title": "[英] Fast Software Rendered 3D Graphics in an Interpreted Language",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://fuckdarioamodei.com",
-    "title": "[英] Fuck Dario Amodei",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
-    "title": "[英] Tektronix TDS3000(B) Rotary Encoder Repair",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://sshu.sh/",
-    "title": "[英] SSHush – a policy-aware SSH agent",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "title": "[英] Don't pay Claude API rates",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-    "title": "[英] Signal Desktop Retains Contact Info After You Delete a Chat",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
-    "title": "[英] The Core Math Behind Transformers Was Invented in Soviet Georgia",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://dumpclaude.com/",
-    "title": "[英] Cancel Claude and Keep AI Research Open",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "title": "[英] Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "date": "2026-12-20"
-  },
-  {
-    "link": "https://mitxela.com/projects/precision_clock_xl",
-    "title": "[英] Precision Clock XL",
     "date": "2026-12-20"
   }
 ]
