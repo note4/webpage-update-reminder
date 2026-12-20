@@ -1,7 +1,52 @@
 [
   {
-    "link": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
-    "title": "[英] Moral Deskilling: How AI Weakens the People Who Decide",
+    "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+    "title": "[英] The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://github.com/anthropics/rattle/pull/27",
+    "title": "[英] No Thanks",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "title": "[英] I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://valk-lang.dev/blog/valk-0-11",
+    "title": "[英] Valk Lang 0.11 Release",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "title": "[英] A 17 year old macOS bug",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://github.com/deepseek-ai/3fs",
+    "title": "[英] 3FS: High Performance Distributed Filesystem",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "title": "[英] Mistral 5 Architecture Notes",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://loderunner2099.techpique.com",
+    "title": "[英] Lode Runner 2099 (now with online vs/coop play)",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://luxir.org/",
+    "title": "[英] Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50979008",
+    "title": "[英] undefined",
     "date": "2026-12-21"
   },
   {
@@ -27,51 +72,6 @@
   {
     "link": "https://news.ycombinator.com/item?id=50977627",
     "title": "[英] Ask HN: What are your predictions for 2027?",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
-    "title": "[英] What if the genie helped us experience beauty in code?",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-    "title": "[英] The free-energy principle: a unified brain theory? (2010) [pdf]",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-    "title": "[英] Was It Picasso's Work? Is It Yours?",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://asciipr0n.com/bonnie/art.html",
-    "title": "[英] You Can Tell",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-    "title": "[英] Datasette-Enrichments-Re2 0.2a0",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://github.com/hitxueliang/cancel-without-pain",
-    "title": "[英] Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50977135",
-    "title": "[英] Future of AI",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-    "title": "[英] What RLHF and human in the loop mean",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://blog.anew.social/announcing-login-with-bridgy/",
-    "title": "[英] Announcing: Login with Bridgy",
     "date": "2026-12-21"
   }
 ]
