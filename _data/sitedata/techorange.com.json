@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://techorange.com/2026/12/21/openai-discloses-eim1-goal-drift-incident/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "OpenAI 內部模型 EIM1 遭員工誤設而連網：監控已判定權限提升，卻因該指令來自員工而未送人工審查",
+    "date": "2026-12-21 12:33:24"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/delta-npi-ai-diatwin-aidc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "全球在地化、AI 加速新品迭代：數位雙生如何打造韌性、高效營運？",
+    "date": "2026-12-21 12:31:19"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/anthropic-blocks-claude-pretraining-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Anthropic 限制下一代 Claude Opus 協助 LLM 預訓練研究，內部研究模型不在此限：為了安全還是打壓競爭？",
+    "date": "2026-12-21 12:27:01"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/itri-openusd-ros2-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "縮短機器人開發驗證週期，工研院以共用數位模型串聯台灣供應鏈",
+    "date": "2026-12-21 10:52:43"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/moby-is-built-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【會穿鞋的工業人形機器人】Noble Machines 推 Moby，開放 API 讓客戶保有機器人學到的技能",
+    "date": "2026-12-21 10:28:53"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/maple-ai-private-data-protect/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【隱私 AI 瞄準中小企業】桌面代理 Maple Work，可串接 Claude、Codex 協作並限縮資料分享",
+    "date": "2026-12-21 09:59:53"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/meta-project-vellum-book-scanning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "停用盜版書，模型就會退步？Meta 內部文件揭露買書掃描計畫，2025 年 10 月底已購 239 萬本",
+    "date": "2026-12-21 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/jpmorgan-ai-agents-empower-wealth-advisors/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "拆解摩根大通 AI 平台：想用逾 25 個 AI 代理人放大財富顧問的能力！而非取代他們",
+    "date": "2026-12-21 08:00:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/21/sap-supply-chain-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "SAP 高層：供應鏈韌性不再拼庫存，而是讓 AI 代理在授權範圍內即時行動",
     "date": "2026-12-21 06:00:00"
@@ -33,45 +73,5 @@
     "link": "https://techorange.com/2026/12/18/mistral-5-nano-flash-open-weight-china/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Mistral 5 拿下中國以外開放權重最高分，小模型 Nano 可在單張 GPU 運行、資安可自管",
     "date": "2026-12-18 12:46:12"
-  },
-  {
-    "link": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Anthropic 推「Claude Conjectures」：公開數百個 AI 生物學猜想，啟動最高 1 億美元補助實驗室驗證！",
-    "date": "2026-12-18 12:16:34"
-  },
-  {
-    "link": "https://techorange.com/2026/12/18/ai-pricing-tools/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "商品究竟該打幾折？從 Gap 到美妝品牌，用 AI 評估降價的必要性",
-    "date": "2026-12-18 10:58:41"
-  },
-  {
-    "link": "https://techorange.com/2026/12/18/robinhood-chain-pons-rug-pulls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Robinhood Chain 迷因幣熱潮退燒，熱門平台 Pons 豁免機制遭指控被用來套現",
-    "date": "2026-12-18 10:13:05"
-  },
-  {
-    "link": "https://techorange.com/2026/12/18/google-ftc-1-billion-coppa-gemini-default-on/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Google 付 10 億美元和解兒少隱私案，FTC 點名 Gemini 預設開啟、搜尋 AI 關不掉",
-    "date": "2026-12-18 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/18/apple-micron-memory-supply-cloudflare-bot-traffic/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】Apple 砸 85 億美元鎖定記憶體供應！機器人占網頁請求六成",
-    "date": "2026-12-18 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/aifian-agentic-commerce-meta-muse/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Meta Muse 登台掀 AI Agent 話題，AIFIAN「伴伴」主打站內下單到貨",
-    "date": "2026-12-17 16:40:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/physical-intelligence-launches-pi1-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "不把機器人控制「外掛」在 VLM 上：Physical Intelligence 推 π1，能處理的任務長度從 39 秒躍升將近 7 分鐘",
-    "date": "2026-12-17 16:01:14"
-  },
-  {
-    "link": "https://techorange.com/2026/12/17/fanruan-bi-finebi/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "如何把 BI 資產化為「營運記憶」？帆軟攜手台灣晶技與康那香，拆解企業 AI 的經營地圖與治理邊界",
-    "date": "2026-12-17 15:42:16"
   }
 ]
