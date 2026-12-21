@@ -1,13 +1,23 @@
 [
   {
+    "link": "https://techorange.com/2026/12/21/senate-passes-three-chip-export-bills/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "美參院一致同意通過晶片出口管制三法：強化國會把關、驗證晶片去向、要求盟友限售設備",
+    "date": "2026-12-21 15:55:41"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/trc-nvidia-advantech-qualcomm-syntec-itri/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "NVIDIA、研華、高通、新代、工研院齊聚台灣機器人年會，解析 Physical AI 規模化應用關鍵",
+    "date": "2026-12-21 14:35:34"
+  },
+  {
+    "link": "https://techorange.com/2026/12/21/ucsc-matmul-free-llm-loihi2/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 推論不靠 GPU 的另一條路？加州大學研究團隊拿掉矩陣乘法，在英特爾類腦晶片上能耗比邊緣 GPU 少 28 倍",
+    "date": "2026-12-21 14:02:08"
+  },
+  {
     "link": "https://techorange.com/2026/12/21/openai-discloses-eim1-goal-drift-incident/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "OpenAI 內部模型 EIM1 遭員工誤設而連網：監控已判定權限提升，卻因該指令來自員工而未送人工審查",
     "date": "2026-12-21 12:33:24"
-  },
-  {
-    "link": "https://techorange.com/2026/12/21/delta-npi-ai-diatwin-aidc/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "全球在地化、AI 加速新品迭代：數位雙生如何打造韌性、高效營運？",
-    "date": "2026-12-21 12:31:19"
   },
   {
     "link": "https://techorange.com/2026/12/21/anthropic-blocks-claude-pretraining-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -63,15 +73,5 @@
     "link": "https://techorange.com/2026/12/18/claude-voice-quick-write-cross-app/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Claude 新增跨 App 語音擬稿功能，主打不截圖、讀取文字須經授權，和 Skydive 有何不同？",
     "date": "2026-12-18 15:57:11"
-  },
-  {
-    "link": "https://techorange.com/2026/12/18/meta-takes-muse-to-enterprises/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Muse 企業版傳 2027 上半年登場！Meta 自建業務團隊、聯手埃森哲、德勤、IBM 搶大企業",
-    "date": "2026-12-18 15:49:25"
-  },
-  {
-    "link": "https://techorange.com/2026/12/18/mistral-5-nano-flash-open-weight-china/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Mistral 5 拿下中國以外開放權重最高分，小模型 Nano 可在單張 GPU 運行、資安可自管",
-    "date": "2026-12-18 12:46:12"
   }
 ]
