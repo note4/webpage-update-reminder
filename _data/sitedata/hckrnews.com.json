@@ -1,5 +1,65 @@
 [
   {
+    "link": "https://www.theguardian.com/technology/2025/jun/04/reddit-lawsuit-ai-startup-anthropic-data",
+    "title": "[英] Anthropic turned out to be worse than OpenAI after all",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "title": "[英] Unexpected goal drift during use of an internal model",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "title": "[英] Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "title": "[英] Show HN: Which way should your coffee lid hole point?",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+    "title": "[英] 'Strict liability': The legal standard states are using to try to rein in AI",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://macintog.github.io/rattle-ml-audit/",
+    "title": "[英] Anthropic's Rattle Language Architecture Systematically Bricks ML Work",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+    "title": "[英] What Cosmic Ray Damage Does to Cameras in Space",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+    "title": "[英] My Thoughts on the Rust Rewrite of Postgres",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://octopus-os.si/experiments/silent-earth/",
+    "title": "[英] What models do when humanity disappears",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+    "title": "[英] An Unneccessary Number of Alphas",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://ieeexplore.ieee.org/document/11835877",
+    "title": "[英] Leo I and Univac I: The Race to Build the First Business Computer",
+    "date": "2026-12-21"
+  },
+  {
+    "link": "https://github.com/wojfil/iskierka",
+    "title": "[英] Iskierka – programming language for synthetic data generation",
+    "date": "2026-12-21"
+  },
+  {
     "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
     "title": "[英] The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
     "date": "2026-12-21"
@@ -11,67 +71,7 @@
   },
   {
     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "title": "[英] I Got a Live Feed of Everyone's Gemini Chat Titles",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://valk-lang.dev/blog/valk-0-11",
-    "title": "[英] Valk Lang 0.11 Release",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-    "title": "[英] A 17 year old macOS bug",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://github.com/deepseek-ai/3fs",
-    "title": "[英] 3FS: High Performance Distributed Filesystem",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-    "title": "[英] Mistral 5 Architecture Notes",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://loderunner2099.techpique.com",
-    "title": "[英] Lode Runner 2099 (now with online vs/coop play)",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://luxir.org/",
-    "title": "[英] Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50979008",
-    "title": "[英] undefined",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-    "title": "[英] Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-    "title": "[英] Eating blueberries increases blood flow to brain regions linked to cognition",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-    "title": "[英] The next version of Bluetooth will stream video",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "title": "[英] It's already too late",
-    "date": "2026-12-21"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=50977627",
-    "title": "[英] Ask HN: What are your predictions for 2027?",
+    "title": "[英] I got a live feed of everyone's Gemini chat titles",
     "date": "2026-12-21"
   }
 ]
