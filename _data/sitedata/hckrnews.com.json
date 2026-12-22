@@ -1,77 +1,77 @@
 [
   {
-    "link": "https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/",
-    "title": "[英] Computing matmul with exponent 9/4",
+    "link": "https://github.com/vjeux/slean",
+    "title": "[英] slean: A faster, drop-in Lean 4 toolchain that just works",
     "date": "2026-12-22"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=50997356",
-    "title": "[英] Tell HN: Google Search syndication hearing is on live now",
+    "link": "https://bikenyc.netlify.app/",
+    "title": "[英] Bike Around NYC",
     "date": "2026-12-22"
   },
   {
-    "link": "https://google.github.io/GNM/",
-    "title": "[英] GNM – Google's new open-source 3D digital human head engine",
+    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "title": "[英] DeepSeek prices may be causing Anthropic to influence government regulations",
     "date": "2026-12-22"
   },
   {
-    "link": "https://www.cgd.pt/",
-    "title": "[英] Portugal's largest bank shuts website and app after cyberattack",
+    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "title": "[英] Kimi K3.2 Flash",
     "date": "2026-12-22"
   },
   {
-    "link": "https://support.apple.com/en-us/150285",
-    "title": "[英] macOS Golden Gate 27.3.1 Released",
+    "link": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+    "title": "[英] How it works: time-based garbage collection triggering",
     "date": "2026-12-22"
   },
   {
-    "link": "https://www.spacex.com/launches/starship-flight-16",
-    "title": "[英] Starship Flight 16",
+    "link": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+    "title": "[英] With models later than Claude 5.5, structured outputs might never match schema",
     "date": "2026-12-22"
   },
   {
-    "link": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-    "title": "[英] Anthropic Just Exposed the Whole AI Shitshow [video]",
+    "link": "https://mesmer.tools/free-tools/tts-generator",
+    "title": "[英] Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
     "date": "2026-12-22"
   },
   {
-    "link": "https://commontraces.org/",
-    "title": "[英] Upload your agent logs to accelerate open-source LLM research",
+    "link": "https://anthwopic.com/constitution-2026",
+    "title": "[英] Cwaude's Constitution",
     "date": "2026-12-22"
   },
   {
-    "link": "https://abixb.github.io/hindsight/",
-    "title": "[英] Show HN: I built an HTML tool that decodes HN comment history",
+    "link": "https://twitter.com/littmath/status/2135122318204526837",
+    "title": "[英] Opus 5.6 blocks any research in number theory and algebraic geometry",
     "date": "2026-12-22"
   },
   {
-    "link": "https://www.jonat.li/writing/share-your-traces",
-    "title": "[英] Don't cancel your subscriptions, open-source your traces",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "title": "[英] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "date": "2026-12-22"
   },
   {
-    "link": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
-    "title": "[英] Libgit2 v2.0.0 Released",
+    "link": "https://github.com/NAMIP-Computer-Museum/gamma60",
+    "title": "[英] Reference and emulation material about Bull GAMMA 60 second generation computer",
     "date": "2026-12-22"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=50997045",
-    "title": "[英] undefined",
+    "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "title": "[英] We are entering the software singularity",
     "date": "2026-12-22"
   },
   {
-    "link": "https://mathenchant.wordpress.com/2026/12/18/numbers-at-play/",
-    "title": "[英] Numbers at Play",
+    "link": "https://github.com/apple/container",
+    "title": "[英] Apple Container (2025)",
     "date": "2026-12-22"
   },
   {
-    "link": "https://lwn.net/Articles/1115628/",
-    "title": "[英] Git 2.98.0 Released",
+    "link": "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/",
+    "title": "[英] How the carrier snail carefully dresses itself",
     "date": "2026-12-22"
   },
   {
-    "link": "https://andonlabs.com/evals/vending-bench-3",
-    "title": "[英] Vending-Bench 3",
+    "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "title": "[英] Opus 5.6 can't write a tokenizer",
     "date": "2026-12-22"
   }
 ]

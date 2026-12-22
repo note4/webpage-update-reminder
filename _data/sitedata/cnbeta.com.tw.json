@@ -1,5 +1,55 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591944.htm",
+    "title": "开发者推出“禁Claude”许可证抗议研究限制，Claude拒绝处理相关代码",
+    "date": "2026-12-22 07:12:37"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591942.htm",
+    "title": "西雅图借助Google AI排查并优化红绿灯配时",
+    "date": "2026-12-22 07:11:41"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591940.htm",
+    "title": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股 总值或超200亿美元",
+    "date": "2026-12-22 07:10:13"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591938.htm",
+    "title": "OpenAI发布网络安全专用模型GPT-6.2 Cyber 漏洞利用测试成功率达82.7%",
+    "date": "2026-12-22 07:09:59"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591936.htm",
+    "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一",
+    "date": "2026-12-22 07:09:41"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591934.htm",
+    "title": "OpenAI发布GPT-Ada：能设计芯片、写软件，还能控制机器人",
+    "date": "2026-12-22 07:09:24"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591932.htm",
+    "title": "曝英伟达拟在美国以外保留服务器所有权 参与GPU租金分成",
+    "date": "2026-12-22 07:09:05"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591930.htm",
+    "title": "三星下一代Galaxy Watch或放弃OLED 改用更亮的microLED屏幕",
+    "date": "2026-12-22 07:05:18"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591928.htm",
+    "title": "331票赞成0票反对 美国众议院通过AI芯片出口管制法案并送交特朗普签署",
+    "date": "2026-12-22 06:26:16"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1591926.htm",
+    "title": "英伟达CEO黄仁勋再度道歉并承诺加强监督",
+    "date": "2026-12-22 06:25:23"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/tech/1591924.htm",
     "title": "OpenAI 放宽网络安全专业人士使用限制 推出新一代网络安全模型",
     "date": "2026-12-22 05:50:34"
@@ -23,55 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/tech/1591916.htm",
     "title": "开发者让第七代iPod Nano跑起了Mac OS X 10.1",
     "date": "2026-12-22 03:54:54"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591914.htm",
-    "title": "Anthropic修订《Claude 宪章》 加强对自主AI智能体的约束",
-    "date": "2026-12-22 03:25:31"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591912.htm",
-    "title": "三星移动业务主管要求下一代Galaxy手机要“让老用户迫不及待想换机”",
-    "date": "2026-12-22 03:24:57"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591910.htm",
-    "title": "上海网约车新规首日：合规司机日入破千，出行板块大涨",
-    "date": "2026-12-22 02:48:00"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591908.htm",
-    "title": "中国汽车11月欧洲销量翻倍 大卖16万辆",
-    "date": "2026-12-22 02:47:24"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591906.htm",
-    "title": "从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
-    "date": "2026-12-22 02:47:09"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591904.htm",
-    "title": "英国与欧盟达成协议 再次推迟实施脱欧后电动汽车关税",
-    "date": "2026-12-22 02:46:54"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591902.htm",
-    "title": "江波龙发布首款LPDIMM内存模块 面向边缘AI设备提供低功耗高带宽方案",
-    "date": "2026-12-22 02:28:47"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591900.htm",
-    "title": "DeepMind可解释性团队负责人尼尔·南达辞职 呼吁政府强制放缓前沿AI研发",
-    "date": "2026-12-22 02:28:22"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591898.htm",
-    "title": "Proton推出注重隐私的翻译服务 向Google翻译发起挑战",
-    "date": "2026-12-22 02:17:30"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1591896.htm",
-    "title": "首个开源AV2视频编码器问世 官方测试称码率比AV1低约30%",
-    "date": "2026-12-22 01:34:57"
   }
 ]
