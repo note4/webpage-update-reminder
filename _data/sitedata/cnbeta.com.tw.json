@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/movie/1592148.htm",
+    "title": "宫本茂在《塞尔达传说》真人电影直面会上致敬山姆·尼尔",
+    "date": "2026-12-23 07:31:57"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592146.htm",
+    "title": "OpenAI披露三个月暂停模型输出至少41次 所有推理研究须先过安全审批",
+    "date": "2026-12-23 07:31:18"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592144.htm",
+    "title": "Anthropic被测出监控漏洞：861次模拟攻击零人工预警",
+    "date": "2026-12-23 07:31:01"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592142.htm",
+    "title": "iPhone 18机身厚度曝光：仅增加0.05mm 电池容量突破4000mAh",
+    "date": "2026-12-23 07:30:40"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592140.htm",
+    "title": "美情报机构被曝与OpenAI、Anthropic分享情报 谋求对华竞争优势",
+    "date": "2026-12-23 07:30:22"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592138.htm",
+    "title": "马斯克称“盲视”已备好首次人体植入，只等FDA批准",
+    "date": "2026-12-23 07:30:07"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592136.htm",
+    "title": "三星显示发布5200尼特新一代高亮QD-OLED面板 首次推出83英寸型号",
+    "date": "2026-12-23 07:28:21"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592134.htm",
+    "title": "微软继续为Windows 11“瘦身” 2027年1月将开启新一轮内存优化测试",
+    "date": "2026-12-23 07:26:44"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/science/1592132.htm",
+    "title": "微波等离子体20秒造出水泥熟料 碳排放有望因此削减九成",
+    "date": "2026-12-23 07:25:58"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/movie/1592130.htm",
     "title": "《塞尔达传说》真人电影首张官方海报 明年4月30日上映",
     "date": "2026-12-23 05:30:25"
@@ -28,50 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/science/1592120.htm",
     "title": "SpaceX 完成史上首次“星舰”与助推器双回收 实现前所未有的成功",
     "date": "2026-12-23 03:56:50"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592118.htm",
-    "title": "5美元树莓派助力改装玩家解锁英伟达GPU隐藏核心 核心数翻倍但性能未翻倍",
-    "date": "2026-12-23 03:53:48"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592116.htm",
-    "title": "标普下调英伟达信用评级 直指高层管理人员失职",
-    "date": "2026-12-23 03:27:13"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592114.htm",
-    "title": "借助AI的网络攻击呈指数级增长 网络安全公司和受害机构不堪重负",
-    "date": "2026-12-23 03:27:00"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592112.htm",
-    "title": "英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早",
-    "date": "2026-12-23 01:59:21"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1592110.htm",
-    "title": "美国爱达荷国家实验室新型微型反应堆首次实现临界 面向产业开放测试",
-    "date": "2026-12-23 00:43:57"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592108.htm",
-    "title": "Aurora Silicon公测版发布 Linux现在可在M1至M6全系苹果芯片Mac上运行",
-    "date": "2026-12-23 00:30:12"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592106.htm",
-    "title": "苹果发布iPhone Duo养护指南：开合要像翻书，别往铰链缝里塞东西",
-    "date": "2026-12-22 23:47:56"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592104.htm",
-    "title": "美国国会芯片出口管制法案过关 黄仁勋丑闻成关键推手 谁是赢家谁是输家",
-    "date": "2026-12-22 23:47:36"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1592102.htm",
-    "title": "罗曼太空望远镜首秀：9小时拍下超200万颗恒星 一图尽览恒星诞生、成长与消亡",
-    "date": "2026-12-22 23:46:57"
   }
 ]
