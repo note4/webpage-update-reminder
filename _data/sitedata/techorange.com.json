@@ -1,5 +1,25 @@
 [
   {
+    "link": "https://techorange.com/2026/12/23/anthropic-claude-bitcoin-pq-notes/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "比特幣換上抗量子簽章要付出什麼代價？Claude 筆記試算：極端情境下，每區塊付款從 4,728 筆降到 321 筆",
+    "date": "2026-12-23 13:12:46"
+  },
+  {
+    "link": "https://techorange.com/2026/12/23/metr-anthropic-agent-oversight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "METR 駐點 Anthropic：首輪 85% 模擬代理攻擊通過攔截，監督用 AI 有時還會違背自身判斷作答",
+    "date": "2026-12-23 12:08:58"
+  },
+  {
+    "link": "https://techorange.com/2026/12/23/ai-answers-and-the-ad-dilemma/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Google 美國搜尋 68% 零點擊，如何把廣告放進 AI 答案？一文看懂三大方向",
+    "date": "2026-12-23 11:49:01"
+  },
+  {
+    "link": "https://techorange.com/2026/12/23/emerging-role-in-artificial-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【AI 安全把關者的兩難】嵌入式評估員要獨立查核，還得承受組織壓力",
+    "date": "2026-12-23 10:05:33"
+  },
+  {
     "link": "https://techorange.com/2026/12/23/anthropic-economic-index-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "台灣 Claude 使用指數兩年半從全球第 7 跌到第 36，微軟統計 AI 普及率則升到 33.8%",
     "date": "2026-12-23 08:10:00"
@@ -53,25 +73,5 @@
     "link": "https://techorange.com/2026/12/22/uta-wireless-cat-bis-iot-1nce-nb/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Cat.1 bis 讓 IoT 出海更簡單！UTA Wireless 模組搭配 1NCE，助力 IoT 產品從開發走向全球市場",
     "date": "2026-12-22 10:13:13"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充",
-    "date": "2026-12-22 10:06:13"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/mit-ai-robot-workspace-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【小模型記重點，大模型退居訓練】MIT 提出工作空間模型，讓機器人記得物品放在哪裡",
-    "date": "2026-12-22 09:49:45"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/ai-agents-go-shopping/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【Agentic Commerce 時代】AI 代顧客購物，商家要認得它，也要讓它記得顧客的品牌偏好",
-    "date": "2026-12-22 09:49:38"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/lee-feng-chien-2027-ai-software-defined-hardware/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "專訪簡立峰：矽谷吹起「軟體定義硬體」，台灣製造會退向供應鏈末端，還是趁勢合作？",
-    "date": "2026-12-22 08:10:00"
   }
 ]
