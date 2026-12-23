@@ -1,5 +1,15 @@
 [
   {
+    "link": "https://techorange.com/2026/12/23/spencerliu-warrenbuffett-finops/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【劉永信專欄】巴菲特說「善良會複利」，我收到了什麼樣的人生股息？",
+    "date": "2026-12-23 16:02:41"
+  },
+  {
+    "link": "https://techorange.com/2026/12/23/deepseek-tops-ai-attack-benchmark/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "DeepSeek 奪 AI 攻防測試攻擊榜首！OpenAI、Anthropic 拒絕攻擊，卻包辦防禦前三",
+    "date": "2026-12-23 15:44:47"
+  },
+  {
     "link": "https://techorange.com/2026/12/23/anthropic-claude-bitcoin-pq-notes/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "比特幣換上抗量子簽章要付出什麼代價？Claude 筆記試算：極端情境下，每區塊付款從 4,728 筆降到 321 筆",
     "date": "2026-12-23 13:12:46"
@@ -63,15 +73,5 @@
     "link": "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習",
     "date": "2026-12-22 12:04:08"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用",
-    "date": "2026-12-22 10:44:13"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/uta-wireless-cat-bis-iot-1nce-nb/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Cat.1 bis 讓 IoT 出海更簡單！UTA Wireless 模組搭配 1NCE，助力 IoT 產品從開發走向全球市場",
-    "date": "2026-12-22 10:13:13"
   }
 ]
