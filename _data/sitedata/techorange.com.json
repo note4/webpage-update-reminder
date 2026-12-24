@@ -1,5 +1,15 @@
 [
   {
+    "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
+    "date": "2026-12-24 17:22:29"
+  },
+  {
+    "link": "https://techorange.com/2026/12/24/mckinsey-ai-usage-surges-30x/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "麥肯錫 token 支出增至約 6 倍，仍不設硬性上限：靠自動路由、用量儀表板控 AI 成本",
+    "date": "2026-12-24 17:19:34"
+  },
+  {
     "link": "https://techorange.com/2026/12/24/cloudflare-ai-attack-response-surge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Cloudflare 應變求助電話增 3,000%，攻擊者盯上測試環境：只封鎖 IP 為何不夠？",
     "date": "2026-12-24 12:32:05"
@@ -63,15 +73,5 @@
     "link": "https://techorange.com/2026/12/23/emerging-role-in-artificial-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【AI 安全把關者的兩難】嵌入式評估員要獨立查核，還得承受組織壓力",
     "date": "2026-12-23 10:05:33"
-  },
-  {
-    "link": "https://techorange.com/2026/12/23/anthropic-economic-index-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "台灣 Claude 使用指數兩年半從全球第 7 跌到第 36，微軟統計 AI 普及率則升到 33.8%",
-    "date": "2026-12-23 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/23/amazon-lets-instinct-recommend-products/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "封鎖 Muse、ChatGPT 後，亞馬遜開放 AI 代理 Instinct 推薦商品，為何結帳仍留自家？",
-    "date": "2026-12-23 08:00:00"
   }
 ]
