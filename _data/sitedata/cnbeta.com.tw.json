@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://www.cnbeta.com.tw/articles/game/1592354.htm",
+    "title": "Epic预计2027年游戏业裁员将集中在未及时采用生成式AI的团队",
+    "date": "2026-12-24 07:13:04"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592352.htm",
+    "title": "腾讯QClaw今日停运 数据备份仅剩3个月",
+    "date": "2026-12-24 07:12:39"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592350.htm",
+    "title": "代码从编写到审批都交给AI？Claude Code之父晒最新工作流",
+    "date": "2026-12-24 07:12:11"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592348.htm",
+    "title": "尊界刹车事件大结局了，有个搅浑水的却隐身了 ？",
+    "date": "2026-12-24 07:11:52"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592346.htm",
+    "title": "Cybercab交付、马斯克打赌赢了 2000万粉丝博主准备剃光头",
+    "date": "2026-12-24 07:11:14"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592344.htm",
+    "title": "微软用AI重写Windows 11“照片”应用图库 部分代码被命名为“VibePhotos”",
+    "date": "2026-12-24 07:08:49"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/tech/1592342.htm",
+    "title": "奥特曼呼吁美国政府设立新联邦机构监管前沿AI",
+    "date": "2026-12-24 07:05:56"
+  },
+  {
+    "link": "https://www.cnbeta.com.tw/articles/game/1592340.htm",
+    "title": "外媒认为《塞尔达传说：黄昏公主》更适合作为下一部重制作品",
+    "date": "2026-12-24 05:28:34"
+  },
+  {
     "link": "https://www.cnbeta.com.tw/articles/science/1592338.htm",
     "title": "日本研究团队研发纳米颗粒液体变焦镜头 有望让相机和手机更轻薄",
     "date": "2026-12-24 04:39:47"
@@ -33,45 +73,5 @@
     "link": "https://www.cnbeta.com.tw/articles/tech/1592326.htm",
     "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
     "date": "2026-12-24 01:47:55"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592324.htm",
-    "title": "SpaceX称未经授权的乌克兰无人机大量使用了Starlink服务",
-    "date": "2026-12-24 01:32:43"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592322.htm",
-    "title": "Cloudflare称12月以来网络攻击应急响应呼叫量激增3000% AI黑客工具成主因",
-    "date": "2026-12-24 00:57:33"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592320.htm",
-    "title": "商汤发布轻量开源多模态模型SenseNova-Decision-4B：能自主玩游戏 8GB显卡可运行",
-    "date": "2026-12-24 00:56:59"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592318.htm",
-    "title": "TrendForce：2027年NAND供应过剩加剧 DRAM价格有望趋缓",
-    "date": "2026-12-24 00:55:44"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592316.htm",
-    "title": "三星新款电磁灶可监测锅中水温变化 水将沸腾时自动降低火力防止溢出",
-    "date": "2026-12-24 00:51:12"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592314.htm",
-    "title": "微软全面重构驱动程序机制 计划将安全软件移出Windows内核",
-    "date": "2026-12-24 00:13:15"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/tech/1592312.htm",
-    "title": "传iPhone Duo 2将配备类似iPhone 18 Pro相机模组 却可能因此放弃MagSafe磁吸卡包",
-    "date": "2026-12-24 00:12:31"
-  },
-  {
-    "link": "https://www.cnbeta.com.tw/articles/science/1592310.htm",
-    "title": "子宫并非一片漆黑?新研究发现母亲腹中的光线或如月夜",
-    "date": "2026-12-23 23:12:03"
   }
 ]

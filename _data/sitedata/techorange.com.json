@@ -1,5 +1,25 @@
 [
   {
+    "link": "https://techorange.com/2026/12/24/softbank-daiwa-humanoid-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "日本營建業人力較高峰少三成，軟銀、大和房屋教人形機器人裝地板支柱，先不進工地",
+    "date": "2026-12-24 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/24/ai-cyberattacks-overwhelm-security-firms/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AI 駭客攻擊激增，資安公司量能滿載：有企業早已預付費用，仍被拒於門外",
+    "date": "2026-12-24 08:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/24/2027-digital-marketing-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "2027 行銷新挑戰：當 AI 開始替人類購物，品牌為何更需要「真人感」？",
+    "date": "2026-12-24 06:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/24/intel-china-ai-chips-foxconn-kawasaki-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾！鴻海攜川崎重工在台布局 AI 機器人",
+    "date": "2026-12-24 05:30:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/23/spencerliu-warrenbuffett-finops/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【劉永信專欄】巴菲特說「善良會複利」，我收到了什麼樣的人生股息？",
     "date": "2026-12-23 16:02:41"
@@ -53,25 +73,5 @@
     "link": "https://techorange.com/2026/12/22/nvidia-edge-ai-hackathon-manufacturing/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "資料不出廠、免 MES 也能導入──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松直指產業第一線實務營運痛點",
     "date": "2026-12-22 17:28:17"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/claude-opus-sonnet-5-6-launch/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Claude Opus 5.6、Sonnet 5.6 登場！新功能「3D Builds」描述需求就能建模，還能 3D 列印",
-    "date": "2026-12-22 15:37:42"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/china-ai-gap-domestic-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型",
-    "date": "2026-12-22 14:10:28"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用",
-    "date": "2026-12-22 12:06:53"
-  },
-  {
-    "link": "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習",
-    "date": "2026-12-22 12:04:08"
   }
 ]
