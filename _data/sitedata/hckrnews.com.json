@@ -1,77 +1,77 @@
 [
   {
+    "link": "https://www.fermionresearch.com/research/neutrino-2/",
+    "title": "[英] Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+    "title": "[英] OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+    "title": "[英] Coloring Call Stacks",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+    "title": "[英] Did OpenAI just ban Codex from composing music through code?",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://paulirish.github.io/chromatype/",
+    "title": "[英] ChromaType: Syntax Highlighting Baked into the Font",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+    "title": "[英] Unflattening a singleton array to one with (2^63-1)^2 elements",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "title": "[英] The PalmPilot was a software wonderland–no app store required",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "title": "[英] A sonnet for another machine",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=51031812",
+    "title": "[英] Warn HN: Vultr server down for 3 days, support unreachable",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+    "title": "[英] DOSember 2026: Super VGA and the Edge of Yesterday",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://chakibbelgaid.com/writing/rattle-zlib-energy/",
+    "title": "[英] Where the joules go in verified code: Rattle's zlib, measured",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://nissestyrelsen.dk/en/index.html",
+    "title": "[英] Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "title": "[英] Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+    "date": "2026-12-24"
+  },
+  {
+    "link": "https://github.com/dj-haley/nocklayer",
+    "title": "[英] Deterministic GPU training and inference with integers instead of floats",
+    "date": "2026-12-24"
+  },
+  {
     "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
     "title": "[英] Opus 5.6 passes Opus 5.5 as most condescending model",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://lithowar.com/stand-with-asml/",
-    "title": "[英] I Stand with ASML",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://museumofmodernai.art/",
-    "title": "[英] The Museum of Modern A.I. opens its doors",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://devin.ai/blog/neon-vs-opus",
-    "title": "[英] Neon vs. Opus: we measured what benchmarks can't tell you",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://www.oled-info.com/oled-inkjet-printing",
-    "title": "[英] OLED ink jet printing: introduction and market status (2025)",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://runbeyondreality.com/",
-    "title": "[英] Ono-Sendai Model 7",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-    "title": "[英] The Tragedy of WebRTC",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
-    "title": "[英] UK Judiciary Shares AI Prompts for Litigants in Person",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-    "title": "[英] DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-    "title": "[英] Ironies of Automation [pdf]",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://tiller.fyi/gorilla-arms/",
-    "title": "[英] Gorilla Arm Syndrome (2022)",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "title": "[英] Anthropic's \"shadow company\" of AI agents",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-    "title": "[英] Exercise does not cause Atrial Fibrillation in men",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-    "title": "[英] Paged Out Issue #10 [pdf]",
-    "date": "2026-12-24"
-  },
-  {
-    "link": "https://hexagonmath.org/2612.06298v1",
-    "title": "[英] Integer Factorization Reduces to Finding Nash Equilibrium",
     "date": "2026-12-24"
   }
 ]
