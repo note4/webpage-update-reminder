@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "title": "[英] Windows 3.1 source code from OS/2 leaked",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://github.com/Ionavel/WPSplinter-askey",
+    "title": "[英] Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://apocalypse.watch/",
+    "title": "[英] Apocalypse Warning System",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=51045530",
+    "title": "[英] Tell HN: Merry Christmas",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "title": "[英] Zerotier Data Security Incident",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://nithinbekal.com/posts/ruby-4-1/",
+    "title": "[英] What's New in Ruby 4.1",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+    "title": "[英] Meta's legal exposure for spammy ads isn't going away quickly",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=51044577",
+    "title": "[英] Tell HN: Merry Christmas",
+    "date": "2026-12-25"
+  },
+  {
     "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
     "title": "[英] I spent three months investigating Pangram's false positives",
     "date": "2026-12-25"
@@ -32,46 +72,6 @@
   {
     "link": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
     "title": "[英] Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
-    "title": "[英] Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=51042923",
-    "title": "[英] Tell HN: Merry Christmas",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
-    "title": "[英] US ambassador to Belgium threatens country",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "title": "[英] Backdoor in upstream anacron since Dec 2025",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-    "title": "[英] Cutting files is a broken abstraction",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://coldwar2.org/report-nvidia-chips-found-in/",
-    "title": "[英] Nvidia chips found in Iranian drones used against U.S. forces",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://arjunbajaj.com/roc-is-sans-io/",
-    "title": "[英] Roc is sans-io",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://github.com/openai/codex/issues/70477",
-    "title": "[英] OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
     "date": "2026-12-25"
   }
 ]
