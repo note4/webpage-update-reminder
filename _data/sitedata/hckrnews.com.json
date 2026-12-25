@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://pixelart.studio/",
+    "title": "[英] Show HN: Open-source Pixel Art games harness",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://yle.fi/a/74-20264001",
+    "title": "[英] Object shot down by Finland \"highly likely\" a Russian cruise missile",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://simulation.segfaulte.com/",
+    "title": "[英] You Are in a Simulation",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://regolith-desktop.com/",
+    "title": "[英] Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://meetevenlab.vercel.app/",
+    "title": "[英] Evenlab, a new color space",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+    "title": "[英] CollectWise (YC F24) Is Hiring",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "title": "[英] Anacron was backdoored, what now",
+    "date": "2026-12-25"
+  },
+  {
+    "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "title": "[英] Opus had silently removed full protein sequences from our mutation SFT data",
+    "date": "2026-12-25"
+  },
+  {
     "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
     "title": "[英] Windows 3.1 source code from OS/2 leaked",
     "date": "2026-12-25"
@@ -32,46 +72,6 @@
   {
     "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
     "title": "[英] Meta's legal exposure for spammy ads isn't going away quickly",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=51044577",
-    "title": "[英] Tell HN: Merry Christmas",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-    "title": "[英] I spent three months investigating Pangram's false positives",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-    "title": "[英] Nvidia appoints interim crisis team for the next time something goes Huang",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://github.com/ombrine/ombrine",
-    "title": "[英] Ombrine – a web browser written from scratch in Go",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://calif.io/research/airdrop",
-    "title": "[英] A full 0-click AirDrop chain from a TLS bug",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-    "title": "[英] Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-    "title": "[英] Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-    "date": "2026-12-25"
-  },
-  {
-    "link": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
-    "title": "[英] Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
     "date": "2026-12-25"
   }
 ]
