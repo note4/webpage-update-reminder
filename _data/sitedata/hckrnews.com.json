@@ -1,5 +1,60 @@
 [
   {
+    "link": "https://github.com/resarytrew/bookworm",
+    "title": "[英] Bookworm is a 3D PDF reader",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "title": "[英] Happy Eyeballs v3 in Firefox",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+    "title": "[英] SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "title": "[英] Abandonment of safe medical advice by LLMs under patient resistance",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://thiesen.dev/posts/you-are-not-google/",
+    "title": "[英] You Are Not Google",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://github.com/ajensenwaud/sparkish",
+    "title": "[英] Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://github.com/rysana-os/ftlc",
+    "title": "[英] FTLC is a _fast_ C and C++ compiler",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+    "title": "[英] Goodbye, Indie Hacking",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://mindstalk.net/vinge/vinge-sing.html",
+    "title": "[英] The Coming Technological Singularity, Vernor Vinge (1993)",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "title": "[英] In-browser STM32 bare metal Arduino-like IDE",
+    "date": "2026-12-26"
+  },
+  {
+    "link": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+    "title": "[英] Iran vows to destroy US AI infrastructure if war resumes",
+    "date": "2026-12-26"
+  },
+  {
     "link": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents/",
     "title": "[英] How to influence your coworker's agents",
     "date": "2026-12-26"
@@ -11,67 +66,12 @@
   },
   {
     "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-    "title": "[英] Thin NbP wires outperform copper in computer chips – ASM International",
+    "title": "[英] Thin NbP wires outperform copper in computer chips",
     "date": "2026-12-26"
   },
   {
     "link": "https://news.ycombinator.com/item?id=51055881",
     "title": "[英] Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-    "title": "[英] Dolphin Progress Release 2612",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-    "title": "[英] Hardening Neural Networks for Space",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://ytimesy.com/blog/bash-only",
-    "title": "[英] Bash is the only tool a coding agent needs",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "title": "[英] Evil Attractor States in LLMs",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-    "title": "[英] 150 Years of the Telephone",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-    "title": "[英] End of an Era",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://github.com/ryanseys/zr",
-    "title": "[英] Show HN: Zr – Ruby compiler written in Ruby",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://aaryan1524.github.io/Visualize/",
-    "title": "[英] /visualize (open-source skill to visualize anything)",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://heartofthelake.art/",
-    "title": "[英] Recreation of the EIM-1 wedding alignment incident",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://github.com/daedlock/hyperbox",
-    "title": "[英] Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-    "date": "2026-12-26"
-  },
-  {
-    "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-    "title": "[英] Why does England have green belts?",
     "date": "2026-12-26"
   }
 ]
