@@ -1,77 +1,77 @@
 [
   {
-    "link": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
-    "title": "[英] Static site hosting, only slightly overengineered",
+    "link": "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "title": "[英] OpenAI proves the non-rank part of BSD as well",
     "date": "2026-12-27"
   },
   {
-    "link": "https://alexwlchan.net/2026/static-git/",
-    "title": "[英] Publishing Git repos with a static site generator",
+    "link": "https://github.com/yuvadm/shrincs",
+    "title": "[英] Experimental Rust verifier for the SHRINCS signature scheme",
     "date": "2026-12-27"
   },
   {
-    "link": "https://gaissmai.github.io/bart/",
-    "title": "[英] How BART Works",
+    "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "title": "[英] Dav1d 1.6.0 Concorde",
     "date": "2026-12-27"
   },
   {
-    "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-    "title": "[英] Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+    "title": "[英] You Can't Force People to Fix Things: An Interview with Colin Percival",
     "date": "2026-12-27"
   },
   {
-    "link": "https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet",
-    "title": "[英] Chia Amisola: There Are No Gardens on the Internet",
+    "link": "https://stryker-mutator.io/docs/",
+    "title": "[英] Stryker – What is mutation testing?",
     "date": "2026-12-27"
   },
   {
-    "link": "https://sic.pm/about/purpose/",
-    "title": "[英] Is by humans, for humans and about humans – statement of purpose",
+    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "title": "[英] Intel GPU D270: Software Ready for Evolving AI Models",
     "date": "2026-12-27"
   },
   {
-    "link": "https://wewilllove2027.com/",
-    "title": "[英] We Will Love 2027",
+    "link": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
+    "title": "[英] Varifocal liquid lens slims and speeds photography optics",
     "date": "2026-12-27"
   },
   {
-    "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-    "title": "[英] Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+    "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "title": "[英] Europe builds world-class EVs – but will Americans pay the price?",
     "date": "2026-12-27"
   },
   {
-    "link": "https://erwinflaming.ca/mars",
-    "title": "[英] Mars Cannot Be Observed",
+    "link": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+    "title": "[英] Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
     "date": "2026-12-27"
   },
   {
-    "link": "https://ratspace.io/",
-    "title": "[英] Rethinking the Linux desktop as a terminal multiplexer",
+    "link": "https://www.pcjs.org/blog/2026/12/21/",
+    "title": "[英] Revisiting Windows NT circa April 1991",
     "date": "2026-12-27"
   },
   {
-    "link": "https://github.com/goigarg/shivpanel",
-    "title": "[英] Made a tiny hosting and mail panel for 256-512MB VPS boxes",
+    "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "title": "[英] WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
     "date": "2026-12-27"
   },
   {
-    "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-    "title": "[英] US bill would require identity checks to download certain AI models",
+    "link": "https://osaidefense.org/",
+    "title": "[英] OSAI Defense",
     "date": "2026-12-27"
   },
   {
-    "link": "https://news.ycombinator.com/item?id=51067587",
-    "title": "[英] Ask HN: What skills do you want to develop or improve in 2027?",
+    "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "title": "[英] Meta-review identifies what works and what doesn't, to reduce crime and violence",
     "date": "2026-12-27"
   },
   {
-    "link": "https://scheme-index.aartaka.me/r7rs_all.html",
-    "title": "[英] Scheme Index (R7RS Large and SRFIs)",
+    "link": "https://jeremycai.com/writing/new-model-decay",
+    "title": "[英] New Model Decay",
     "date": "2026-12-27"
   },
   {
-    "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
-    "title": "[英] Can AI do your taxes? Not quite yet",
+    "link": "https://github.com/ghassan-gaidi/parrot",
+    "title": "[英] Parrot – Find tests that pass without testing anything",
     "date": "2026-12-27"
   }
 ]
