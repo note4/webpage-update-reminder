@@ -1,5 +1,15 @@
 [
   {
+    "link": "https://techorange.com/2026/12/28/nike-digital-print/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "開發時間從三週到三天，Nike 如何用數位列印加快氣墊鞋的研發速度？",
+    "date": "2026-12-28 06:01:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/28/spacex-nvidia-chip-purchases-meta-smart-glasses-ban/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【科技早餐】SpaceX 傳砸 2,500 億美元買 NVIDIA 晶片！荷蘭成全球首個禁售 Meta 智慧眼鏡國家",
+    "date": "2026-12-28 05:30:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/26/tech-trends-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線",
     "date": "2026-12-26 06:29:00"
@@ -63,15 +73,5 @@
     "link": "https://techorange.com/2026/12/23/deepseek-tops-ai-attack-benchmark/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "DeepSeek 奪 AI 攻防測試攻擊榜首！OpenAI、Anthropic 拒絕攻擊，卻包辦防禦前三",
     "date": "2026-12-23 15:44:47"
-  },
-  {
-    "link": "https://techorange.com/2026/12/23/anthropic-claude-bitcoin-pq-notes/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "比特幣換上抗量子簽章要付出什麼代價？Claude 筆記試算：極端情境下，每區塊付款從 4,728 筆降到 321 筆",
-    "date": "2026-12-23 13:12:46"
-  },
-  {
-    "link": "https://techorange.com/2026/12/23/metr-anthropic-agent-oversight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "METR 駐點 Anthropic：首輪 85% 模擬代理攻擊通過攔截，監督用 AI 有時還會違背自身判斷作答",
-    "date": "2026-12-23 12:08:58"
   }
 ]

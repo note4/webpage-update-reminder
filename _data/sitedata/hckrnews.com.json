@@ -1,5 +1,60 @@
 [
   {
+    "link": "https://beyondtheveg.co.uk/mass/",
+    "title": "[英] MASS: Music Assistant Shelf Selector",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+    "title": "[英] Anthropic engineer argues Claude should have conditional lethal authority",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+    "title": "[英] My framework for AI-free game dev",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://hackerdude.tech/vault/Anubis/",
+    "title": "[英] Everything Wrong With Anubis('s default configuration)",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://en.wikipedia.org/wiki/Chinese_puzzle_ball",
+    "title": "[英] Chinese Puzzle Ball",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+    "title": "[英] US AI Compute to More Than Quintuple by 2028",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+    "title": "[英] Frequency Modulation Synthesis",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://twitter.com/MilesCranmer/status/2137236204248764563",
+    "title": "[英] The smallest MNIST classifier (95% in 154 bytes, weights included)",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+    "title": "[英] You Had No Taste Before AI",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "title": "[英] Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "date": "2026-12-28"
+  },
+  {
+    "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "title": "[英] Everything I know about arithmetic tensor geometry",
+    "date": "2026-12-28"
+  },
+  {
     "link": "https://philreichert.org/read/0254-fred-fish-public-domain-ecosystem.html",
     "title": "[英] The Fred Fish Disks: How Amiga Software Really Spread",
     "date": "2026-12-28"
@@ -17,61 +72,6 @@
   {
     "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
     "title": "[英] Things AI won't do in 2027",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-    "title": "[英] The Vindication of Ernst Mach?",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=51076993",
-    "title": "[英] Ask HN: What's with the AI psychosis psyop on this forum these days?",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "title": "[英] New stool test detects 90% of colorectal cancer cases",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://news.ycombinator.com/item?id=51076681",
-    "title": "[英] Tell HN: Dot refuses to run sudo, lies about reason",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://hexrat.cc/pages/blog/2026_12_23",
-    "title": "[英] Predictive store forwarding on Zen 3",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-    "title": "[英] Windows 3.1 source code leaked",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-    "title": "[英] Jucheware: The Everyday Software of North Korean IT Workers [video]",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "http://chunkofcoal.com/posts/gpu-json/",
-    "title": "[英] JSON Huang: an algorithm for parsing JSON on GPUs",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://xnn.ch/research/lunar-orientation/",
-    "title": "[英] A geometric investigation of lunar orientation",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "title": "[英] Pulling Up the Ladder, Locking Down the Future",
-    "date": "2026-12-28"
-  },
-  {
-    "link": "https://abhi.now/blog/an-eink-keychain-thing/",
-    "title": "[英] I Got an E-Ink Keychain Thing",
     "date": "2026-12-28"
   }
 ]
