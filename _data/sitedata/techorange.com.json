@@ -1,5 +1,35 @@
 [
   {
+    "link": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "雲端業者 2027 資本支出估破兆美元，中研院：美國出口管制恐讓部分 AI 伺服器訂單延後",
+    "date": "2026-12-29 14:43:02"
+  },
+  {
+    "link": "https://techorange.com/2026/12/29/claude-desktop-umber-finch-device-check/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Claude 桌面版藏加密模組檢查電腦資安設定，Anthropic 移除並承認程式碼超出測試所需",
+    "date": "2026-12-29 14:31:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/29/healthcare-cyber-physical-security/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【醫療業是連網設施資安先行者】從採購合約到網路分段，醫院的經驗值得其他產業借鏡",
+    "date": "2026-12-29 09:08:11"
+  },
+  {
+    "link": "https://techorange.com/2026/12/29/netomi-adx-studio-ai-personalize-website/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【讓網站像實體店一樣招呼客人】Netomi 推 ADX Studio，主打打造 AI 自適應互動網站",
+    "date": "2026-12-29 09:05:48"
+  },
+  {
+    "link": "https://techorange.com/2026/12/29/lee-feng-chien-2027-frontier-decision-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "專訪簡立峰：不必事事問大模型，只做選擇題的「決策模型」更快也更便宜",
+    "date": "2026-12-29 08:10:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/29/china-ends-battery-export-tax-rebates/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "中國電池出口退稅元旦歸零，2027 年續推太陽能、鋰電池產能調控，細節未公布",
+    "date": "2026-12-29 08:00:00"
+  },
+  {
     "link": "https://techorange.com/2026/12/29/disney-adobe-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "迪士尼用自家 IP 訓練專屬 AI！讓樂園創意設計從數月縮至數天",
     "date": "2026-12-29 06:00:00"
@@ -43,35 +73,5 @@
     "link": "https://techorange.com/2026/12/28/ai-kagi-mail-gmail-alternative/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【如果你不想當 Google 的「產品」】Kagi 推 Kagi Mail 測試版，主打隱私、挑戰 Gmail",
     "date": "2026-12-28 09:29:57"
-  },
-  {
-    "link": "https://techorange.com/2026/12/28/uk-employment-tribunal-ai-prompts/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "AI 生成文件拖慢英國就業法庭，庭長公布一套 20 條提示詞範本：不捏造判例、不迎合使用者",
-    "date": "2026-12-28 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/28/nike-digital-print/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "開發時間從三週到三天，Nike 如何用數位列印加快氣墊鞋的研發速度？",
-    "date": "2026-12-28 06:01:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/28/spacex-nvidia-chip-purchases-meta-smart-glasses-ban/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】SpaceX 傳砸 2,500 億美元買 NVIDIA 晶片！荷蘭成全球首個禁售 Meta 智慧眼鏡國家",
-    "date": "2026-12-28 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/26/tech-trends-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線",
-    "date": "2026-12-26 06:29:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "完成率 98% 還不能上線？人形機器人 Atlas 速度僅車廠最低需求一半，平均每 20 分鐘仍需人員介入",
-    "date": "2026-12-25 08:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
-    "date": "2026-12-24 17:22:29"
   }
 ]
