@@ -1,5 +1,45 @@
 [
   {
+    "link": "https://techorange.com/2026/12/30/how-google-labs-finds-next-ai-hit/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "新點子從 1 至 2 名工程師起步，行不通就停：Google Labs 如何尋找下一個 AI 熱門產品？",
+    "date": "2026-12-30 15:53:34"
+  },
+  {
+    "link": "https://techorange.com/2026/12/30/israel-idf-robotics-force-million-drones/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "以色列成立第四軍種專管機器人，目標 2028 年底前採購 100 萬架無人機",
+    "date": "2026-12-30 15:34:02"
+  },
+  {
+    "link": "https://techorange.com/2026/12/30/spencerliu-2026-year-review/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【劉永信專欄】2026 年回顧！盤點這些年我創業投資過的事",
+    "date": "2026-12-30 15:04:34"
+  },
+  {
+    "link": "https://techorange.com/2026/12/30/amd-ai-developer-day-adi-taione-opensource4you/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "AMD AI Developer Day 集結產官學與開源社群，拆解企業 AI 落地與降本增效全端解方",
+    "date": "2026-12-30 15:00:00"
+  },
+  {
+    "link": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵",
+    "date": "2026-12-30 12:25:40"
+  },
+  {
+    "link": "https://techorange.com/2026/12/30/ai-cheaper-to-use-pricier-to-build-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "GPU 租金恐再翻倍、AI 用起來卻更便宜：投資人看 2027 年，前沿實驗室定價權將面臨考驗",
+    "date": "2026-12-30 11:47:42"
+  },
+  {
+    "link": "https://techorange.com/2026/12/30/deat-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【DEAT 專欄】從 AI 硬體大國到智慧服務經濟：展望 2027 臺灣數位平台產業新局",
+    "date": "2026-12-30 11:11:17"
+  },
+  {
+    "link": "https://techorange.com/2026/12/30/developer-survey/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【當 AI 寫程式比人還快】工程師的新價值：判斷該做什麼、哪裡能走捷徑、哪裡不能",
+    "date": "2026-12-30 09:54:50"
+  },
+  {
     "link": "https://techorange.com/2026/12/30/cloudmile-fde-bigquery-autoscaling-dataform/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "Google Cloud 資料上雲 4 大挑戰怎麼解？CloudMile 萬里雲工程師分享實戰心得！",
     "date": "2026-12-30 09:40:00"
@@ -33,45 +73,5 @@
     "link": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "雲端業者 2027 資本支出估破兆美元，中研院：美國出口管制恐讓部分 AI 伺服器訂單延後",
     "date": "2026-12-29 14:43:02"
-  },
-  {
-    "link": "https://techorange.com/2026/12/29/claude-desktop-umber-finch-device-check/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Claude 桌面版藏加密模組檢查電腦資安設定，Anthropic 移除並承認程式碼超出測試所需",
-    "date": "2026-12-29 14:31:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/29/healthcare-cyber-physical-security/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【醫療業是連網設施資安先行者】從採購合約到網路分段，醫院的經驗值得其他產業借鏡",
-    "date": "2026-12-29 09:08:11"
-  },
-  {
-    "link": "https://techorange.com/2026/12/29/netomi-adx-studio-ai-personalize-website/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【讓網站像實體店一樣招呼客人】Netomi 推 ADX Studio，主打打造 AI 自適應互動網站",
-    "date": "2026-12-29 09:05:48"
-  },
-  {
-    "link": "https://techorange.com/2026/12/29/lee-feng-chien-2027-frontier-decision-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "專訪簡立峰：不必事事問大模型，只做選擇題的「決策模型」更快也更便宜",
-    "date": "2026-12-29 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/29/china-ends-battery-export-tax-rebates/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "中國電池出口退稅元旦歸零，2027 年續推太陽能、鋰電池產能調控，細節未公布",
-    "date": "2026-12-29 08:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/29/disney-adobe-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "迪士尼用自家 IP 訓練專屬 AI！讓樂園創意設計從數月縮至數天",
-    "date": "2026-12-29 06:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/29/tech-breakfast-20261229-sk-hynix-hbm4e-mass-production/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【科技早餐】SK 海力士提前量產 HBM4E！2028 年客製化 AI 晶片 HBM 需求估達 2024 年的 35 倍",
-    "date": "2026-12-29 05:30:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/28/https-techorange-com-trc-tri-temc-solomon-vicone-intel/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "從產線自動化到 AI 勞動力，達明機器人、TEMC、所羅門、VicOne、Intel 解析 Physical AI 產業新契機",
-    "date": "2026-12-28 16:40:35"
   }
 ]
