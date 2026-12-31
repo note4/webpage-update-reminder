@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://techorange.com/2026/12/31/2026-taiwan-robotics-conference-challenge-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "一場集結近 500 萬資源的台灣機器人挑戰賽：為何 NVIDIA、台灣硬體業者紛紛響應？",
+    "date": "2026-12-31 15:52:31"
+  },
+  {
+    "link": "https://techorange.com/2026/12/31/moore-threads-launches-s6000-gpu/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "美國晶片管制法案生效前夕，中國摩爾線程推 S6000：稱算力達前代三倍，量產時程未定",
+    "date": "2026-12-31 14:05:43"
+  },
+  {
+    "link": "https://techorange.com/2026/12/31/compute-pod/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【温宏駿專欄】算力要變成金融資產，缺的不是錢，是交付證明",
+    "date": "2026-12-31 14:01:09"
+  },
+  {
+    "link": "https://techorange.com/2026/12/31/microsoft-ai-ceo-15-predictions-for-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "2027 年 AI 若能自己賺錢付算力費，人類還關得掉嗎？微軟 AI 執行長提出 15 項預測",
+    "date": "2026-12-31 11:51:18"
+  },
+  {
+    "link": "https://techorange.com/2026/12/31/anthropic-foiled-hack-google-gemini-code-theft/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "Alphabet 將 Gemini 程式碼遭竊列為「重大」資安事件，卻沒說重大在哪",
+    "date": "2026-12-31 11:49:33"
+  },
+  {
     "link": "https://techorange.com/2026/12/31/reduce-ai-coding-token-in-three-tiers/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【別讓最貴的模型做粗活】AI 寫程式把判斷交給前沿模型，讀資料、改程式交給便宜模型",
     "date": "2026-12-31 09:47:10"
@@ -21,7 +46,7 @@
   },
   {
     "link": "https://techorange.com/2026/12/30/how-google-labs-finds-next-ai-hit/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "新點子從 1 至 2 名工程師起步，行不通就停：Google Labs 如何尋找下一個 AI 熱門產品？",
+    "title": "Google Labs 如何尋找下一個 AI 熱門產品？新點子從 1 至 2 名工程師起步，行不通就停",
     "date": "2026-12-30 15:53:34"
   },
   {
@@ -48,30 +73,5 @@
     "link": "https://techorange.com/2026/12/30/ai-cheaper-to-use-pricier-to-build-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "GPU 租金恐再翻倍、AI 用起來卻更便宜：投資人看 2027 年，前沿實驗室定價權將面臨考驗",
     "date": "2026-12-30 11:47:42"
-  },
-  {
-    "link": "https://techorange.com/2026/12/30/deat-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【DEAT 專欄】從 AI 硬體大國到智慧服務經濟：展望 2027 臺灣數位平台產業新局",
-    "date": "2026-12-30 11:11:17"
-  },
-  {
-    "link": "https://techorange.com/2026/12/30/developer-survey/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "【當 AI 寫程式比人還快】工程師的新價值：判斷該做什麼、哪裡能走捷徑、哪裡不能",
-    "date": "2026-12-30 09:54:50"
-  },
-  {
-    "link": "https://techorange.com/2026/12/30/cloudmile-fde-bigquery-autoscaling-dataform/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Google Cloud 資料上雲 4 大挑戰怎麼解？CloudMile 萬里雲工程師分享實戰心得！",
-    "date": "2026-12-30 09:40:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "韓國發布 AI 代理個資指南：用戶按了批准，業者仍有保護義務，不能轉嫁責任",
-    "date": "2026-12-30 08:10:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/30/china-takes-first-step-on-ai-law/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "中國首部全面性 AI 法草案送審！「關鍵 AI」設特別規定，開源模型責任歸屬待釐清",
-    "date": "2026-12-30 08:00:00"
   }
 ]
