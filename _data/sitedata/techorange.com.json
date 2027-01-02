@@ -1,5 +1,10 @@
 [
   {
+    "link": "https://techorange.com/2027/01/02/2027-manufacturing-industry/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+    "title": "【Deloitte 2027 製造業展望報告】工業實體 AI 採用率將衝上 91%，面對成本上揚須補強 AI 代理建韌性",
+    "date": "2027-01-02 06:29:00"
+  },
+  {
     "link": "https://techorange.com/2027/01/01/techorange-2027-trends-report-highlight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "【2027 趨勢觀察報告】全球 AI 支出估達 4 兆美元，僅 37% 受訪者稱有助獲利：27 項關鍵趨勢一次看",
     "date": "2027-01-01 06:00:00"
@@ -68,10 +73,5 @@
     "link": "https://techorange.com/2026/12/30/amd-ai-developer-day-adi-taione-opensource4you/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
     "title": "AMD AI Developer Day 集結產官學與開源社群，拆解企業 AI 落地與降本增效全端解方",
     "date": "2026-12-30 15:00:00"
-  },
-  {
-    "link": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-    "title": "Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵",
-    "date": "2026-12-30 12:25:40"
   }
 ]
