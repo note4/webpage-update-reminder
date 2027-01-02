@@ -1,77 +1,77 @@
 [
   {
-    "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-    "title": "[英] Outperforming Rust's HashMap with 300 Lines of C",
+    "link": "https://github.com/Zefan-Cai/LastKV",
+    "title": "[英] Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training",
     "date": "2027-01-02"
   },
   {
-    "link": "https://media.ccc.de/v/40c3-2894-about-time-a-deep-dive-into-clock-comparisons-using-telecommunication-fibers",
-    "title": "[英] A deep dive into clock comparisons using telecommunication fibers [video]",
+    "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "title": "[英] Blood language: More sweat and tears than proper benchmarking",
     "date": "2027-01-02"
   },
   {
-    "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-    "title": "[英] The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+    "link": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
+    "title": "[英] Stewart Brand Has Died",
     "date": "2027-01-02"
   },
   {
-    "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-    "title": "[英] Vim flaw allows Linux, macOS command execution when opening files",
+    "link": "https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree",
+    "title": "[英] How Many Units Should Be in the Metric System? Even NIST Experts Disagree",
     "date": "2027-01-02"
   },
   {
-    "link": "https://playbigdill.com/",
-    "title": "[英] Show HN: Big Dill – Pickleball in the browser",
+    "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+    "title": "[英] Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
     "date": "2027-01-02"
   },
   {
-    "link": "https://github.com/calebj0seph/yonder",
-    "title": "[英] Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+    "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+    "title": "[英] 3D printing: How we print our own server parts",
     "date": "2027-01-02"
   },
   {
-    "link": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-    "title": "[英] They got hooked on farming in videogames. Now they're trying to do it for real",
+    "link": "https://ghost.hack.build",
+    "title": "[英] StarCraft Ghost Full Game Restored (Mostly)",
     "date": "2027-01-02"
   },
   {
-    "link": "https://whimsy.fm/archive",
-    "title": "[英] Show HN: I typeset 27,000 books to make a new literature archive",
+    "link": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html",
+    "title": "[英] The largest ever scorpion may be a crustacean",
     "date": "2027-01-02"
   },
   {
-    "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-    "title": "[英] Is there anything left in the dream of cold fusion?",
+    "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "title": "[英] Stewart Brand has died",
     "date": "2027-01-02"
   },
   {
-    "link": "https://techxplore.com/news/2026-12-scammer-revealed.html",
-    "title": "[英] We got a copy of a scammer's computer drive",
+    "link": "https://en.wikipedia.org/wiki/Nth_Country_Experiment",
+    "title": "[英] The Nth Country Experiment",
     "date": "2027-01-02"
   },
   {
-    "link": "https://github.com/rubberduckmaths/octonary-cubic",
-    "title": "[英] Show HN: Creating lean proofs for more minor theories with public agents",
+    "link": "https://news.ycombinator.com/item?id=51154938",
+    "title": "[英] AI Has Dehumanized Me",
     "date": "2027-01-02"
   },
   {
-    "link": "https://dl.acm.org/doi/abs/10.1145/3856960",
-    "title": "[英] BigTime – Characterizing Large Time Service Providers",
+    "link": "https://www.petervijeh.com/projects/iran-strike",
+    "title": "[英] 174 new Polymarket accounts bet 18.6x normal before the Iran strike",
     "date": "2027-01-02"
   },
   {
-    "link": "https://brandonbarker.me/brick-nyc/",
-    "title": "[英] Show HN: Explore New York City in Lego",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "title": "[英] 2026 in LLMs: The year of tools in a loop",
     "date": "2027-01-02"
   },
   {
-    "link": "https://weirdstuff.com/",
-    "title": "[英] Weirdstuff Warehouse Reopens",
+    "link": "https://www.nerfcheck.com",
+    "title": "[英] Gemini 4 Neon is in a sustained nerf",
     "date": "2027-01-02"
   },
   {
-    "link": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
-    "title": "[英] How to squeeze a ballet into 64KiB",
+    "link": "https://suvirbhargav.github.io/claymaid/",
+    "title": "[英] Turn your Mermaid architecture into claymotion",
     "date": "2027-01-02"
   }
 ]
